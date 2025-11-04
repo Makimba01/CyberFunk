@@ -1,0 +1,837 @@
+Sumário Oficial do Guia Básico - CyberFunk: Favela Cibernética
+Introdução: Estilo e Conteúdo
+•	A Filosofia do CyberFunk: Uma nova abordagem para o universo, focada na ideia de que em um mundo sem regras, a sua Postura e o seu Estilo definem quem você é. A vida é um jogo de sobrevivência, não de morte. A jornada é importante.
+•	O Mundo de Sampa City: A queda do antigo Brasil e a ascensão das megacorporações como novos feudos.
+•	O Que é um Cromado?: A definição dos personagens jogadores, os Neons que vivem o "corre" na beira da sociedade.
+Criação de Personagem: Sua História no Neon
+•	A Jornada Começa: A escolha do Caminho (Rebelde, Corporativo, Libertino, Mercenário) e como ele molda a sua narrativa.
+•	O Seu Papel: Detalhamento de cada Classe (Soldado, Quebra-Rede, Engenheiro, etc.) e suas funções.
+•	Atributos, Perícias e a Tabela de Reputação: A distribuição de pontos para os seis atributos e a introdução da mecânica de Reputação, onde a sua fama influencia como o mundo reage a você.
+O Sistema de Regras: A Vida é um Teste
+•	A Mecânica do d%: Como rolar os dados para Testes de Atributo e Perícias.
+•	Ações e Turnos: A estrutura básica do combate e da exploração.
+•	Vida, Resistência e Blindagem: A mecânica de dano e a mitigação.
+Equipamentos e Tecnologia de Campo
+•	Armas e Armaduras: Catálogo de armas, armaduras e vestimentas comuns de Sampa City.
+•	Equipamentos e Utilitários: Ferramentas e itens úteis para o dia a dia e para as missões, desde kits de sobrevivência até dispositivos de comunicação.
+•	Tecnologia de Campo: Obstáculos e Ferramentas: Um guia para o mestre e jogadores sobre os sistemas de segurança (câmeras, torretas, drones) e como interagir com eles.
+Mecânicas de Implantes Cibernéticos e Cromados
+•	A Taxa de Metal: O Preço da Alma: A mecânica de sanidade, onde cada implante adiciona uma Taxa de Metal.
+•	Psicose Cibernética: As consequências de ultrapassar o limite de Taxa de Metal, incluindo a ameaça de um ataque de Feedback Humano de um Quebra-Rede.
+•	Instalação e Manutenção: Regras para obter, instalar e manter os implantes.
+O Ciberespaço: A Dimensão Digital
+•	A Teia Digital: Um guia de como o mundo está interconectado e a importância do Ciberespaço para a sociedade.
+•	O Quebra-Rede: O guia completo para a classe de hackers, suas habilidades e ferramentas.
+•	Mecânica de Hack e Minijogos: Um minijogo para invasões e Plaquetas de Hack (programas) para Quebra-Redes.
+•	Inteligências Artificiais e Fortalezas de Dados: Ameaças e sistemas que protegem os segredos corporativos.
+Sampa City e as Zonas de Influência
+•	Distritos de Sampa City: Um mapa e descrições detalhadas dos distritos, incluindo o Centro Corporativo e as Favelas Verticais.
+•	A Dicotomia Social: Corpes vs. Neons: Uma seção dedicada a explicar a "guerra fria" social que é a base do nosso cenário.
+•	Estigma e Cultura Neon: Uma descrição de como o estilo visual e os implantes Neon afetam a Reputação do personagem, gerando penalidades sociais com Corpes e bônus com o "povo" de rua.
+•	Modos de Operação Corpes: Um guia básico para o mestre sobre como as corporações se comportam, suas estratégias e sistemas de controle.
+•	Mercado de Commodities: Um guia para o sistema de mercado flutuante de Sampa City, com preços que variam de acordo com as ações dos jogadores.
+O Guia do Mestre: Jobs e Encontros
+•	Manchetes e Screamsheets Digitais: Um guia para usar as manchetes de notícias como um recurso de narração e ambientação.
+•	Estrutura de Missões e Jobs: Como criar contratos e missões principais para os jogadores.
+•	Tabelas de Encontros por Distrito: Tabelas específicas para cada distrito de Sampa City, garantindo encontros que se encaixam no ambiente.
+•	Variações de Missão: Introdução de novas nomenclaturas e regras para missões secundárias, missões de contrabando, e o gerenciamento de campanhas a longo prazo.
+•	Criação de Império: A mecânica que permite aos jogadores gerenciar uma base, conquistar áreas e lutar por influência dentro do sandbox do jogo.
+•	Pop-ups e Tutoriais: Uma seção que sugere o uso de caixas de texto com informações e dicas "meta-jogo" para o leitor.
+Expansões e Futuras Publicações (DLCs)
+•	Publicações em Desenvolvimento: Uma página dedicada a listar os próximos guias e expansões que estão sendo planejados para o universo de CyberFunk, como guias de armas, implantes avançados, novas localidades, etc.
+Glossário do Corredor
+•	Uma lista de gírias e termos importantes para o cenário, incluindo Cromados, Quebra-Rede e a filosofia do Neon.
+
+
+=-=-=-=-=-=-=-=-=-==-=-=-=-=-=-=-=-=-=-=-=-=-==-=-=-=-=-=-=-=-=-=-=-==-=-=-=-=-=-=-=-=-=-=-=-=
+
+DESENVOLVIMENTO
+
+1. Introdução: Estilo e Conteúdo
+A Filosofia do CyberFunk: Estilo Acima do Conteúdo
+Cidades erguidas para o céu, arranha-céus de vidro que se perdem nas nuvens, onde Corpes voam em carros luxuosos entre um prédio e outro. Abaixo, um labirinto de becos e luzes de neon em subúrbios, com favelas cibernéticas em contraste gritante com as megacorporações. Uma paisagem que poderia ser a maquete de um futuro paralelo distópico. Esta é Sampa City. E o seu lugar nela não foi feito para ser fácil.
+O mundo te quer como mais um. Mais um número, mais uma peça na engrenagem, mais um ser obediente que se conecta ao sistema e não questiona. Em Sampa City, essa é a regra. Mas você não nasceu para ser a regra. Você nasceu para ser a exceção. A filosofia de CyberFunk se baseia em três pilares:
+•	O Estilo Acima do Conteúdo: Em um mundo onde todos são apenas dados, sua Postura é o seu maior bem. Não importa o que você faça, e sim como você faz. O estilo do seu Cromado, o seu jeito de falar, sua forma de lutar — tudo isso é o que te diferencia dos outros Neons e, mais importante, dos Corpes. A sua imagem é a sua arma.
+•	O Corre é Tudo: Não existe heroísmo em Sampa City, só o "corre". Sua vida é uma série de missões e trabalhos, sejam eles para sobreviver ou para alcançar um objetivo maior. A sua jornada não é sobre salvar o mundo, é sobre lutar por um lugar nele, e a única coisa que importa é a sua equipe e o seu "corre" do dia a dia.
+•	O Limite Não Existe: O mundo corporativo te diz que o limite é o céu, mas eles não sabem que para os Neons, o limite é onde a alma encontra a máquina. Você não tem medo de se Cromar, de se aprimorar, de ir além do que o corpo humano pode fazer. Você vive na linha tênue entre o humano e o cibernético, e é nesse perigo que você se encontra.
+O Mundo de Sampa City
+O antigo Brasil se foi. O que resta é uma ruína gloriosa, onde os novos deuses são as Megacorporações, e as novas igrejas são os seus arranha-céus de vidro. Após o Cataclismo Econômico, o poder do governo foi privatizado e o antigo território brasileiro foi dividido em Zonas de Influência, cada uma controlada por uma entidade corporativa.
+Sampa City é o coração podre e pulsante dessa nova era. É um labirinto de arranha-céus de vidro, favelas verticais e zonas industriais, onde a tecnologia de ponta coexiste com a gambiarra. A sua vida é um reflexo direto da dicotomia social: os Corpes, que vivem no luxo e na segurança, e os Neons, que vivem à margem, lutando pela sobrevivência. A lei aqui não é a do Estado, é a do mais forte. E a vigilância é constante; o Sistema de Vigilância e Resposta Corporativa (SVRC) não perdoa e não esquece.
+O Que é um Cromado?
+Em Sampa City, o metal corre nas veias tanto quanto o sangue. Um Cromado é, simplesmente, qualquer pessoa que possua implantes cibernéticos. Não é uma questão de "se", mas de "quanto". Tanto os Corpes, com suas próteses de alta tecnologia e quase invisíveis, quanto os Neons, com seus cromos ostensivos e luminosos, são Cromados.
+A sua escolha de implantes e, mais importante, a forma como você os exibe, define sua identidade e seu lugar na sociedade. Os Corpes investem em tecnologia de ponta, discreta e funcional, que lhes permite subir na escala corporativa. Já os Neons usam implantes como uma forma de protesto e expressão, com cores berrantes, luzes neon e designs agressivos.
+Sua aparência é seu cartão de visita. A forma como você se veste, fala e age demonstra quem você é. Em um mundo onde a primeira impressão é tudo, sua escolha de estilo e implantes define como você será visto, aceito ou rejeitado. E essa escolha é o ponto de partida para a dicotomia social. Personagens com um visual Neon ganham status nas ruas, mas sofrem penalidades ao tentar negociar com a alta sociedade Corpe, e o oposto é igualmente verdadeiro.
+Ser um Cromado em Sampa City é viver o paradoxo de ter o poder da máquina, enquanto sua alma e seu estilo definem se você será um peão ou um jogador no tabuleiro.
+
+
+
+
+2. Criação de Personagem: Sua História no Neon
+O mundo te esqueceu, mas sua história começa aqui. Em Sampa City, você não é somente um número no sistema, você é um Cromado. A sua jornada é definida por suas escolhas: o que você faz, por que você faz e, por fim, como você molda seu corpo e sua mente para sobreviver.
+A criação do seu personagem em CyberFunk se resume a três passos principais: a escolha do seu Caminho, a sua Classe e a distribuição dos seus Atributos.
+Escolha do Caminho
+Seu Caminho é a sua bússola moral e narrativa. Ele define o propósito do seu grupo e o tipo de história que você vai viver. Não é uma profissão, é uma ideologia. Escolha o seu:
+•	O Caminho do Rebelde: Você luta para derrubar o sistema que o oprime. Sua missão é desmantelar o poder das corporações, desmascarar conspirações e incendiar a revolução. A vida é dura e os recursos são escassos, mas o ideal vale o sacrifício.
+•	O Caminho do Corporativo: Você joga o jogo dos ricos. Suas missões acontecem nos arranha-céus, em meio à traição, espionagem industrial e guerras de mercado. Você pode não ter a liberdade, mas tem acesso a poder, dinheiro e tecnologia de ponta.
+•	O Caminho dos Libertinos: Você não se importa com a guerra entre o sistema e a rebelião. Sua única meta é a liberdade. Sua jornada é sobre sobreviver, coletar recursos e, talvez, construir um santuário para você e para o seu grupo longe da influência das corporações.
+•	O Caminho do Mercenário: Você vive para o trabalho, e seu trabalho é a sua vida. Sua lealdade é para o melhor pagador, e seus contratos são sua única lei. Você pode ser o mais habilidoso, mas também o mais solitário, vivendo em um mundo onde a confiança é um luxo que você não pode pagar.
+Escolha da Classe
+Sua Classe é o seu papel funcional no jogo, o que você sabe fazer de melhor. A escolha da sua classe não limita seu caminho, apenas define sua especialização e suas habilidades iniciais. Um Soldado pode ser tanto um agente de segurança corporativo quanto um guerrilheiro rebelde.
+•	Soldado: Especialista em combate armado e táticas de campo.
+•	Quebra-Rede: O mestre das redes, especializado em invasão e roubo de dados.
+•	Engenheiro: Construtor e reparador, essencial para a manutenção do grupo.
+•	Trader: Um negociador habilidoso, que consegue vantagens em qualquer mercado.
+•	Nômade Digital: O mestre da sobrevivência, que conhece os segredos do mundo exterior.
+•	Gangster: O especialista em combate de rua e atividades ilícitas.
+•	Caçador de Recompensa: O rastreador implacável, focado em encontrar e capturar alvos.
+•	Artista Marcial: Um combatente letal em combate corpo a corpo.
+•	Miliciano: Um estrategista de campo, que domina o controle de território.
+•	Cientista: Um gênio da biotecnologia e novas tecnologias.
+Atributos e Pontos de Nível
+Seu personagem começa no Nível 1. Cada personagem tem 1 ponto em cada um dos seis atributos, mais 9 pontos para distribuir como quiser, com um máximo de 6 pontos em qualquer atributo no início.
+•	FORÇA: Força e resistência física.
+•	AGILIDADE: Agilidade e reflexos.
+•	TÉCNICA: Habilidade e destreza.
+•	COGNIÇÃO: Inteligência e raciocínio.
+•	SOCIAL: Carisma e negociação.
+•	SORTE: O atributo que pode mudar o destino.
+Você ganha 1 ponto de atributo por nível para distribuir como quiser. No nível 3, você desbloqueia as habilidades de Aprendiz, e a cada 3 níveis, uma nova categoria de habilidades é desbloqueada, levando-o a se tornar um mestre em sua área.
+	Nível Máximo: Cada atributo pode chegar até, no máximo, 12 pontos (Heróico). E deixamos uma ponta mecânica aberta para “níveis épicos”, podendo escalar em até +3 pontos em DLCs futuras, chegando até o 15 (que seria nível LENDÁRIO, mas um nível 12 seria nível “Heróico”)
+	Progressões Futuras: Após se tornar um personagem Lendário, a progressão continua através de uma segunda barra de progressão (que desbloqueia após se atingir o nível 15 Lendário), 
+ATRIBUTOS SECUNDARIOS: 
+REPUTAÇÃO (VER EM REPUTAÇÕES)
+
+3. O Sistema de Regras: A Vida é um Teste
+O mundo de Sampa City é implacável e imprevisível. Para saber se uma ação tem sucesso, você vai precisar do seu conjunto de dados e das regras. A vida é um teste, e aqui estão as ferramentas para você se dar bem.
+A Mecânica do d%
+A base do sistema de regras de CyberFunk é a rolagem de um d100 (dois dados de dez lados) para resolver qualquer ação. O objetivo é sempre rolar um número igual ou menor que o valor de um de seus Atributos ou Perícias.
+•	Valores de Teste: Seu VALOR BASE de atributo é multiplicado por 10 para criar o seu VALOR DE TESTE em porcentagem. Por exemplo, se seu atributo TÉCNICA é 4, seu valor de teste é 40%.
+•	Ações e Dificuldades: O Mestre pode ajustar a dificuldade de uma ação, modificando o seu valor de teste.
+o	Teste Fácil: O valor de teste é dobrado (Valor Teste x2).
+o	Teste Normal: O valor de teste é usado sem modificações.
+o	Teste Difícil: O valor de teste é reduzido pela metade.
+•	Teste de Sorte: Em situações de alta tensão, onde a sua SORTE é o único fator, você pode rolar um d100 e tentar tirar um resultado igual ou menor que o seu valor de Sorte. Isso pode ser a diferença entre a vida e a morte.
+Turnos e Ações
+Um turno de jogo representa um breve período de tempo, onde cada personagem tem a chance de agir.
+•	Ação Principal: A ação principal que o personagem executa em um turno. Pode ser atacar, usar uma habilidade, hackear um sistema, etc.
+•	Ação de Movimento: O personagem pode se mover até seu limite de velocidade por turno.
+•	Ação Menor: Uma ação rápida, como sacar uma arma ou interagir com um item.
+•	Iniciativa: A ordem em que os personagens agem é determinada por um teste de AGILIDADE no início do combate.
+Perícias: O Que Você Sabe Fazer
+As perícias representam o conhecimento, a experiência e as habilidades que seu personagem adquiriu ao longo da vida. Elas estão diretamente ligadas aos seus atributos e são usadas em Testes de Atributo. A seguir, uma lista de perícias associadas a cada atributo.
+
+ESCALABILIDADE EM PERÍCIAS
+	Cada perícia está relacionada, como visto, a um atributo. Entretanto, alguns personagens conseguem ampliar ainda mais os treinamentos em alguma habilidade específica, dando-lhe um bônus nos testes daquela perícia.
+	Ao lado de cada perícia específica, há uma caixa em branco para “Treinado”. Ao lado desta caixa, há uma segunda caixa, em vermelho ou algum indicativo gráfico que represente uma escalabilidade de pressão ou temperatura (uma caixinha com alguma textura avermelhada em volta, amarelo, algo assim), que é da coluna “Especialista”
+	Um personagem pode encomendar um digicurso, ou ND especializada em neuroaprendizagem, para treinar em uma perícia. Ele pode acessar um mercado que contenha esse tipo de produto, e comprar esse melhoramento. Então, ao usá-lo (conforme instruções), após o tempo determinado, o personagem recebe o status ‘Treinado’ para aquela perícia (o personagem ticka a caixinha ao lado da perícia). Um personagem “Treinado” em uma perícia, recebe um bônus de +25% nos testes de atributo daquela perícia.
+	Da mesma forma, um personagem pode obter uma melhoria para virar “Especialista” em uma perícia. Para isso, é necessário que tenha sido treinado nela antes. Ao obter o status especialista em uma perícia, adicione +25% de bônus nos testes de atributo relacionados à perícia (totaliza um total de +50% no nível especialista).
+	Além disso, as classes de personagens disponibilizam treinamentos e especializações em perícias conforme o personagem sobe de nível naquela classe. Assim, ele deve conferir a tabela da classe para verificar 
+em quais níveis ele ganha treinamento em uma perícia determinada ou de sua escolha (a classe define quais tipos de perícias, e quantos pontos/níveis o personagem progride nas perícias)
+	Alternativamente, um mestre pode permitir, também, de maneira narrativa que os personagens adquiram “pontos livres” de treinamento, ou mesmo de especialista, para personagens que tenham utilizado muitas vezes uma mesma perícia ao longo das sessões. O mestre pode tanto definir uma regra clara de quantidade de usos a ser obtido, ou determinar de maneira narrativa, ou intutitiva.
+	Perícias de combate, só podem ser treinadas em agências específicas ou militares, ou mediante NPCs clandestinos ou programas militares de auto defesa. Melhorias de treinamento “especialista” de armas de fogo (e armas branca), só podem ser obtidos com altos escalões de corpes, que não liberam esses dados facilmente (normalmente, oferecem em troca de contratos vitalícios). Conhecer NPCs de dentro desses terminais corporativos, pode conferir um fornecimento clandestino destes programas militares avançados. Os valores para obter treinamento em combate e armas de combate, geralmente são muito caros, e não disponibilizados facilmente (a exceção fica com os clandestinos, que conseguem fornecer ao menos treinamentos básicos de armas de fogo e outras por preço mais acessíveis nas ruas, mediante contatos (é necessário conhecer esses contatos para acessá-los, normalmente troca de serviços e favores podem ser uma possibilidade inicial).
+	CRIAR LISTA DE AGÊNCIAS DE TREINAMENTOS: e outra, cada perícia, tem uma trilha de aprendizagem própria... e esses aprendizados são caros e raros, geralmente, dificultando o acesso ao conhecimento. Seguir o caminho das classes costumam ser a maneira mais fácil de se obter treinamentos e especializações em algumas perícias chave (relacionadas à classe)
+	PERÍCIAS RESTRITAS: algumas perícias são restritas a algumas classes; ainda, algumas perícias possuem um grau de tecnicidade ou treinamento mínimo necessário tão grandes, que não podem ser utilizadas por personagens que não possuam ao menos o nível “treinado” nessas perícias. Quando uma perícia é restrita, uma caixa tickada indicará isso.
+
+	MECÂNICA ALTERNATIVA PARA PERÍCIAS
+•	Ao invés de ser contabilizada mediante graduações escaláveis, as perícias contarão com níveis de especialidade na perícia em específico. Assim, as perícias vem no nível 0, ou não treinadas; com uma graduação investida na perícia, ela passa a ter nível 1, ou treinada; nível 2 para profissa; nível 3 para especialista; e nível 4 para Mestre. Deixaremos aqui um espaço para ser alcançado o nível 5 de perícias, ou Lendário, para expansões futuras.
+•	Adquirindo graduações em perícias: as perícias representam aquilo que o personagem sabe fazer (que foi treinado para tal), tanto nas sua experiência de vida, quanto por meio de suas ocupações e experiências profissionais. Na prática, a classe de personagem indica quais as perícias iniciais do personagem, com suas devidas graduações. A cada nível de classe, ainda, algumas perícias podem aprimorar, conforme o nível (e a tabela de classe indicativa).
+•	Adquirindo graduações em perícias (regra alternativa): alternativamente, as perícias podem ser contabilizadas com um número de pontos de perícia ganho por turno (o número seria indicado pela classe). Vamos tratar como 1 ponto de perícia por nível de personagem. Esses pontos podem ser distribuídos livremente pelo personagem, para ajuda-lo a compor o personagem. Até o nível 2 (adepto), cada ponto de perícia custa 1 ponto para ser aprimorado; para o nível 3 (especialista), são requeridos 2 pontos; e para o nível 4 (mestre), 3 pontos. Ou, alternativamente, cada nível custa um número de pontos igual seu nível, começando com 1 ponto no nível 1, 2 pontos no nível 2 e assim por diante.
+•	Escalabilidade da dificuldade: os níveis de perícia, representam o status, o treinamento geral em que aquele personagem possui com aquela habilidade específica. Uma perícia só pode ser utilizada pelo personagem se ele for treinado, no mínimo (nível 1), a não ser que seja uma perícia livre (essa categoria de perícia, descrita na ficha, permite aos personagens fazerem um teste nela, mesmo sem ter níveis investidos nela. São exemplos de perícias livres percepção, furtividade, saltar, escalar, blefar, persuadir, etc., perícias que são livres, que podem ser utilizadas por qualquer personagem pois não dependem de um treinamento técnico e extensivo para dominar o básico. Já as perícias técnicas, só podem ser utilizadas se o personagem possuir ao menos um nível investido nelas. É o caso de condução, pilotagem, hack, conhecimentos (diversos), sobrevivência, operar mecanismos, etc., ou seja, perícias que exigem um conhecimento técnico, mais aplicado para que possa ao menos fazer o básico.
+•	Graduações de perícias: Cada graduação (ou nível) confere um bônus (ou penalidade) para os testes relacionadas a ela. Uma perícia Não-treinada (nível 0), sempre é testada com -10%  no teste de atributo > alternativa: é testada com o atributo normal (representa a falta de aptidão e treinamento/familiaridade com aquela perícia). Uma perícia em nível 1 , ou Treinada, é testada normalmente, sem aplicar penalidade ou bônus (com bônus de 5%). No nível 2, ou Profissa, o personagem recebe um bônus fixo de 10% nos testes daquela perícia; no nível 3, ou Especialista, esse bônus aumenta para 20%; no nível 4, ou Mestre, o bônus vai para 40%. Além disso, as graduações de perícia também determinam requisitos mínimos para ações ou equipamentos/implantes, etc. (determinados implantes só podem ser instalados corretamente, por um personagem que tenha “operar mecanismos”, ou “biomedicânica” em nível especialista, por exemplo, que representaria um alto grau de conhecimento técnico somente para conseguir operar; ou determinadas ações, como tentar invadir um sistema de IA especialista em captura de invasores, pode necessitar de um nível mínimo para poder ser testada). Isso dá a ideia de que as perícias são niveladas, com categorias de nível, e não uma graduação abstrata. Na prática o personagem ainda vai rolar um d% para testar na prática (nada nessa vida é garantido), mas certas atividades só podem ser acessadas a partir de determinada quantidade de conhecimento adquirido naquela área.
+•	Algumas Skills, aprimoramentos, melhorias, consumíveis, podem fornecer bônus permanentes ou temporários em determinadas perícias.
+•	O nível Lendário pode ser um nível a ser desbloqueado em expansões, elevando absurdamente o nível de uma perícia de um personagem, elevando-a até a níveis quase sobrenaturais (quem vê de fora, acha que não existe). Uma sugestão, seria de, nesse nível, o bônus subir para 100% (o que garantiria sucesso automático em testes fáceis e normais, e valores realmente astronômicos para testes em níveis de dificuldade difíceis.
+
+	NÍVEIS DE DIFICULDADE
+- Os níveis de dificuldade são dados por categorias: Fácil, Médio e Difícil. 
+- Testes de categoria fácil, são testados com o dobro do valor de teste 
+- Testes de categoria Média são testados com o valor de teste original, sem modificações.
+- Testes de categoria Difícil, são testados com a metade do valor de teste.
+- Outros níveis de dificuldade: o Mestre pode precisar, ainda, de maiores (ou menores) níveis de dificuldade para expressar exatamente a dificuldade que pretende transmitir. Assim, ele pode permitir os níveis Muito Fácil (considera uma vitória automática, não precisa lançar dados) e Muito difícil (divida o valor de teste por 4 = ¼ do valor de teste). Adicionalmente, o Mestre ainda pode permitir um último nível, o Lendário. Neste último caso, considere como um teste com 5% APENAS de chance de acerto (independente da graduação do teste do personagem).
+
+CATEGORIAS DE PERÍCIAS
+	Como visto, existem dois grandes grupos de perícias: as Perícias Técnicas e as Perícias Livres
+	PERÍCIAS LIVRES: São perícias que podem ser utilizadas por um personagem, mesmo no nível Não-Treinada. Representam habilidades e capacidades que qualquer personagem pode, ao menos em um grau mínimo, executar. A primeira seção de perícias de cada ATRIBUTO, é destinada às Perícias Livres (e podem ser utilizadas por todos, portanto)
+	PERÍCIAS TÉCNICAS: A segunda seção de perícias de cada ATRIBUTO, são as chamadas Perícias Técnicas. Elas representam habilidades, conhecimentos e capacidades que só podem ser executadas, operacionalizadas ou utilizadas por personagens treinados, isto é, personagens que tenham pelo menos nível 1 (treinado) na respectiva perícia. Elas compõem a segunda seção de perícias de cada atributo (CADA SEÇÃO, VAMOS COLOCAR COM TEXTURA E DESIGN/CORES DIFERENTES PARA DIFERENCIAR AS LIVRES DAS TÉCNICAS)
+	PERÍCIAS DE COMBATE: A terceira e última categoria de perícias, são as perícias de combate. Elas compõem todas as categorias de armas possíveis de encontrar no guia básico e nas DLCs do jogo. 
+	CATEGORIAS (por armas)
+•	Corpo-a-corpo: Briga de Rua (símbolo de punho), Artes Marciais (diversas) (símbolo de um ninja), Lâminas (símbolo de uma katana), Contundentes (símbolo de um porrete), Especiais (machadinhas, kukri, katares, etc.) (símbolo de uma katar ou chakram, mais exótica)
+•	Distância: Armas Pessoais (pistolas, revólveres, canos de disparo em cibernéticos) (símbolo de uma pistola), submetralhadoras (símbolo de uma sub), Fuzis de assalto (símbolo de uma ak47), Espingardas (símbolo de uma 12 clássica), Metralhadoras leves (símbolo de uma .50), Snipers (símbolo de uma RVD ou similar), especiais (besta portátil, arco, besta)
+•	Defensivas: São perícias utilizadas para se defender de ataques. Esquiva (símbolo de bonequinho com rastrinho esquivando), Bloqueio (algumas espadas, e alguns escudos tecnológicos, entram aqui). Assim como as outras categorias de perícias de combate, as perícias defensivas só são obtidas por nível, em determinados níveis (mas devem ser facilitadas, a progressão, para qualquer classe, para não enfraquece-las demais frente a personagens com alta chance de acerto). Aqui, acho que é melhor até colocar lá em cima, ai fica a critério do jogador e/ou NPC se ele vai investir pontos aqui pra melhorar a sua defesa, ou vai cagar...
+•	CATEGORIAS DE NÍVEIS: as perícias de combate funcionam com algumas diferenças das perícias normais. Primeiro, é que elas vão até o nível 4, no máximo. As armas podem ser utilizadas no nível Não-Treinado, com a regra padrão (-5% nos testes daquele atributo; armas especiais de cada categoria, aumentam a penalidade para -10%). Quando no nível 1 (treinado), o personagem faz o teste de atributo normalmente; no nível 2 (profissa) o personagem recebe 5% de bônus nos testes de atributo daquele ataque; no nível 3 (especialista) o personagem recebe um bônus de 10%; no nível 4 (mestre), recebe 20% de bônus. Nível Lendário deveria ser algo de DLC, mas provavelmente 100% desbalancearia o jogo, por isso removi a princípio, porque se seguir na mesma pegada das outras perícias, e mudar o bônus só no final, pode quebrar a regra. Ainda, obter os níveis especialista, e mestre, devem ter restrições sérias, relacionadas à classe e nível, pra não quebrar o jogo.
+•	A regra especial fica por conta da forma de obtenção: um personagem só obtem pontos para aumentar esses valores através de nível de classe (cada classe aumenta em sua própria velocidade, quantos pontos e quais perícias de combate são investidas em qual nível, etc. Se ele quiser mais opções, pode tentar melhorar as armas com melhoramentos de armas, ou adquirindo Skills ou cibernéticas que melhorem a chance de acerto.
+
+	Como se pode observar, a mecânica de perícias de combate caminha para sempre tentar puxar para o 50%, pois a progressão de combates e defesas são iguais, anulando-se, na média, portanto (o desempate vai acontecer nos melhoramentos de armas, nas armas em si que podem ser especiais e conceder bônus, e por fim através de Skills ou cibernéticos, com ainda uma pequena interação com mecânicas de combate que possam melhorar o acerto temporariamente, como “mirar”).
+	Acredito, assim, que deve puxar para o equilíbrio o jogo. Com a tendência a convergir pro 50%. E também, nesse formato, acaba definindo uma design ou desempenho geral sobre as mecânicas de combate e perícias de combate, pois vai acabar que os personagens vão se nivelar pelo “rankeamento”. Por exemplo, um personagem que tem a disposição somente uma arma com nível Treinado, pode estar se arriscando ao enfrentar um oponente com nível especialista ou maior, ou mesmo com esquiva especialista, por exemplo. Isso cria um senso de “rankeamento”, pois eles acabarão se ranqueando. Você deve ter um rank mínimo pra enfrentar determinado oponente, sob pena de dificultar completamente o combate (e também se arriscar). E então, os combos ficarão a cargo de melhoramentos de arma, cibernéticos, Skills, Consumíveis, Armas Raras, etc., para poder desnivelar ou reequilibrar. O combate começa a ficar mais tático (armas raras, podem incluir armas especiais que contenham bônus especiais, melhorando esses stats).
+	Alguns níveis, como Especialista ou Mestre, podem exigir um treinamento intensivo em algum treinador na cidade para concluir (e envolver o pagamento de altas taxas). Seria o custo para se obter e destravar tamanho poder (não devem ser fáceis de obter, portanto).
+	Podemos ter uma build de classes/cibernéticos/itens que possam quebrar o combate pro personagem (deixar muito fácil acertar, em níveis altos, mas é o custo de se permitir realmente o desenvolvimento alto do personagem); por outro lado, pode ter personagens que usam os combos para criar personagens blindados, com alta taxa de defesa e escudos especiais para se tornarem quase que tanques de guerra impenetráveis. Dois desbalanceados mas nichados, que se anulariam entre si, mas causariam desbalanço com outros focos, mas merecem pois focaram só para aquilo (então é combo).
+	Desta forma, também, estimula a criação de mecânicas de rastreio, como hack de rastreio, que permite o personagem analisar as forças e fraquezas de oponentes, resistências, etc., justamente para os personagens terem opções de se preparem adequadamente para qualquer problema, tendo a possibilidade de avaliar os perigos, e sabendo exatamente o que encontrar (cria um valor para esse tipo de mecânica, como o hack de rastreio, mencionado).
+
+
+
+TECNOLÓGICO (TERMO A SE USAR EM ALGUMa parte do game, provável armas/cybers)
+Perícias de CORPO
+•	Luta de Rua: Usar socos, chutes e táticas de briga de rua para causar dano.
+•	Escudo: Capacidade de evitar ataques em combate. Requer Equipamento Defensivo com ‘Escudo’.
+•	Armamento Pesado: Conhecimento e habilidade para manusear armas pesadas.
+•	Intimidação: Usar a presença física e a ameaça para forçar NPCs.
+•	Resistência: A capacidade de resistir a venenos, doenças ou dor.
+•	Escalar: Habilidade de subir paredes, cordas e outras superfícies.
+•	Natação: Capacidade de se mover e sobreviver em ambientes aquáticos.
+Perícias de VELOCIDADE
+•	Pilotagem: Habilidade de dirigir carros, motos, e outros veículos terrestres.
+•	Esquiva: Reflexos para evitar ataques e golpes em combate.
+•	Acrobacia/Parkour: Habilidade de realizar manobras como saltos, cambalhotas e rolamentos, subir/escalar prédios/casas.
+•	Furtividade: Mover-se silenciosamente e esconder-se.
+•	Arremesso: Habilidade de lançar objetos com precisão.
+Perícias de TÉCNICA
+•	Armeiro: Conhecimento para consertar, modificar e criar armas.
+•	Bloqueio: Capacidade de aumentar a chance de evitar danos. Requer uma arma com ‘Bloqueio’
+•	Eletrônica: Habilidade para instalar, reparar e manipular sistemas eletrônicos.
+•	Mecânica: Conhecimento de veículos e máquinas para reparos e modificações.
+•	Cibernética: Habilidade para instalar e remover Implantes Cibernéticos.
+•	Demolição: Conhecimento para manusear e instalar explosivos.
+•	Arrombamento: Habilidade para abrir fechaduras e invadir cofres.
+Perícias de MENTAL
+•	Hacking: A habilidade de invadir redes, sistemas de segurança e bancos de dados.
+•	Ciência: Conhecimento de biologia, química e física.
+•	Medicina: Habilidade para tratar ferimentos e diagnosticar doenças.
+•	Interrogatório: Capacidade de extrair informações de NPCs.
+•	Análise: Habilidade para analisar cenas de crime e documentos.
+•	Conhecimento de Mercado: Habilidade para prever tendências e tomar decisões financeiras.
+Perícias de SOCIAL
+•	Negociação: Habilidade de conseguir melhores preços, salários ou contratos.
+•	Liderança: Capacidade de inspirar e comandar um grupo de NPCs ou aliados.
+•	Blefe: Habilidade de mentir de forma convincente.
+•	Persuasão: Usar lógica e argumentos para convencer um NPC.
+•	Etiqueta Corporativa: Conhecimento das regras de etiqueta nos círculos de alta sociedade.
+Perícias de SORTE
+•	Gambling: Habilidade para vencer jogos de azar.
+•	Intuição: Uma intuição para sentir perigo ou armadilhas.
+•	Ataque Crítico: Aumenta a chance de um acerto crítico em combate.
+•	Fuga da Morte: A chance de sobreviver a uma situação que deveria ser fatal.
+•	Ponto de Sorte: Uma habilidade que permite ao jogador rolar novamente um teste crítico.
+
+O Sistema de Reputação: A Fama do Cromado
+Em Sampa City, a sua fama é a sua moeda. Um personagem com alta Reputação pode conseguir contratos melhores, ser temido por gangues ou ter o respeito de certas facções. A Reputação em CyberFunk é dividida em duas categorias:
+•	Reputação Geral: Reflete a sua fama em toda a cidade. É um valor único, que começa em 0 e aumenta a cada "Corre" bem-sucedido ou a cada feito notável. Uma Reputação Geral alta significa que seu nome é conhecido em todos os distritos, e você pode ser reconhecido por estranhos.
+•	Reputação Específica: Reflete a sua fama dentro de uma facção, gangue ou distrito específico. Por exemplo, você pode ter uma Reputação Específica alta com a gangue "Quebrados do Asfalto", o que lhe daria acesso a armas exclusivas e informações sobre a área, mas isso pode prejudicá-lo se você entrar no território de um grupo rival.
+O Mestre pode usar a Reputação para abrir ou fechar portas para os jogadores. A sua Reputação Específica com os Neons (um valor que pode subir se você ajudar comunidades ou lutar contra Corpes) pode abrir portas que a Reputação Específica com uma corporação (que sobe ao aceitar contratos e proteger os interesses dela) fecharia.
+
+Você levantou um ponto crucial. O combate é o momento em que todas as mecânicas se encontram, e a sua visão de um sistema que equilibra fluidez com consequências narrativas é o que vai tornar o jogo mais dinâmico e menos burocrático. A alta taxa de mortalidade do Cyberpunk 2020 pode ser frustrante, e a sua sugestão de focar na sobrevivência é a abordagem correta para o nosso cenário.
+Vamos construir o sistema de combate do zero, com uma mecânica de dano fixo e um sistema de Dano Crítico que, em vez de se preocupar com cada parte do corpo, foca no impacto dramático.
+Combate e Conflito: As Regras do Asfalto
+Em Sampa City, o conflito é a linguagem universal. Não importa se você está em um tiroteio no beco ou em um duelo de “sabres neon” em um terraço corporativo, a sua habilidade e a sua atitude farão toda a diferença.
+Iniciativa e Ordem de Turno
+O combate começa quando a tensão explode em violência. Para determinar quem age primeiro, todos os personagens envolvidos, sejam eles jogadores ou NPCs, fazem um Teste de VELOCIDADE.
+•	Rolagem: Cada personagem rola 1d10 e soma com seu valor base de VELOCIDADE. Este valor é o seu “Ranking de Iniciativa”
+•	Ordem: Aquele que obtiver o Ranking de Iniciativa (o que significa uma ação mais rápida) age primeiro. Os outros agem em ordem decrescente de RI (Ranking de Iniciativa).
+•	Empate: Em caso de empate, o personagem com o valor de VELOCIDADE mais alto age primeiro. Se o empate persistir, os personagens empatados fazem uma rolagem à parte, de 1d10. O que obtiver o maior valor, vence a disputa interna. Persiste até um dos dois obter número maior no dado.
+Ações de Combate
+Em seu turno, um personagem pode realizar uma Ação Principal, uma Ação de Movimento e uma Ação Menor.
+•	Ação Principal: É a ação mais importante do turno. Pode ser atacar com uma arma, usar uma habilidade especial ou hackear um sistema.
+•	Ação de Movimento: Permite que o personagem se mova até seu limite de velocidade por turno.
+•	Ação Menor: Uma ação rápida que não exige muito tempo ou esforço. Sacar uma arma, se agachar para cobertura ou pegar um item do chão são exemplos.
+Dano, Resistência e Blindagem
+Em CyberFunk, a vida é representada por uma única barra de Resistência, que varia de personagem para personagem. A Blindagem de um colete ou de um implante cibernético é a sua primeira linha de defesa contra o dano, e mitiga (reduz) o dano recebido de determinado tipo (por exemplo, um implante neurodérmico de platina tem blindagem 3 contra danos balísticos, cortantes e concussivos, mas não oferece essa blindagem contra outros tipos de dano, como químicos, veneno, sangramento, etc.)
+1.	Ataque: Para acertar um alvo, você rola um d100 contra uma DIFICULDADE BASE de 50% (de chance de acerto) + VALOR DE ATAQUE (valor de teste da perícia de arma utilizada – valor de teste da perícia defensiva do oponente). Esse cálculo gera a chance de acerto daquele ataque específico, naquelas condições básicas calculadas.
+. Note que esse valor de ataque pode ficar negativo, eventualmente (quando o valor de teste defensivo do oponente é maior que o valor de teste ofensivo do atacante). Nesses casos, esse valor de teste negativo reduzirá a base de 50%.
+2.	Cálculo de Dano: Se o ataque for bem-sucedido, o dano é calculado de forma simples:
+o	O dano de uma arma é um valor fixo, especificado em sua descrição.
+o	Esse dano é acrescido de qualquer modificador de atributo (CORPO para ataques corpo a corpo ou TÉCNICA para armas de fogo) ou de uma habilidade especial.
+o	Por exemplo, uma pistola com 8 de dano causará um total de 8 de dano. Se o seu personagem tiver um atributo TÉCNICA de 5, o dano será 8 + 5 = 13.
+3.	Redução de Dano: O valor de Blindagem do alvo é subtraído do dano final. Se o alvo tiver 5 de Blindagem e o dano for 13, o dano final será 8.
+4.	Dano Crítico: Se um ataque causar 10 ou mais pontos de dano em um único golpe, o alvo sofre um Dano Crítico. O Mestre pode rolar um d10 para determinar a localização do ferimento, e aplicar um efeito narrativo:
+o	1-4: Pernas: O personagem perde o dobro do seu valor de VELOCIDADE no próximo turno.
+o	5-8: Tronco: O personagem sofre uma penalidade de -10% em todos os testes por um turno.
+o	9-10: Cabeça: O personagem sofre uma penalidade de -20% em todos os testes por um turno. Se o dano for letal, ele é nocauteado.
+Essa abordagem de dano e Blindagem torna o combate rápido e direto, enquanto o sistema de Dano Crítico adiciona a tensão e o perigo de golpes sérios sem a necessidade de gerenciar várias barras de vida.
+Perfeito. A sua visão de um sistema de combate mais tático e com números impactantes é o que vai dar a CyberFunk uma identidade própria. As suas ideias sobre dano fixo, chance de crítico e resistências específicas são a base sólida que precisávamos.
+Vamos reconstruir o sistema de combate para incorporar todas essas novas mecânicas.
+________________________________________
+Combate e Conflito: As Regras do Asfalto
+Em Sampa City, o conflito é a linguagem universal. Não importa se você está em um tiroteio no beco ou em um duelo de sabres de luz em um terraço corporativo, a sua habilidade e a sua atitude farão toda a diferença.
+Dano Fixo e Escala Centenária
+A sua ideia de usar múltiplos de 5 para o dano e a vida é excelente. Ela cria um senso de escala heroica, onde cada acerto tem um peso significativo. Em vez de lidar com números pequenos, os jogadores sentirão que suas ações são poderosas.
+•	Dano: O valor de dano de uma arma é fixo e em múltiplos de 5. Uma arma básica pode causar 15 de dano, enquanto uma arma pesada pode causar 50.
+•	Resistência: A vida de um personagem, chamada de Resistência, também é em múltiplos de 5, com personagens iniciantes tendo algo em torno de 100 de Resistência.
+Mecânica de Acerto Crítico
+A chance de um acerto crítico não é mais aleatória; ela é uma habilidade a ser desenvolvida.
+•	Chance de Crítico da Arma: Cada arma tem um valor base de chance de acerto crítico, como 5%, 8% ou 12%.
+•	Bônus de Crítico: O personagem pode ter bônus adicionais de crítico por meio de Cromos, habilidades especiais ou talentos, que são somados ao valor base da arma.
+•	Rolagem: Quando um personagem ataca, ele rola 1d100. Se o resultado for igual ou menor que a Chance de Crítico Total (base + bônus), o ataque é um acerto crítico.
+Resistências e Tipos de Dano
+Para refletir a diversidade de ameaças em um mundo CyberFunk, os danos e as resistências são categorizados.
+•	Tipos de Dano:
+o	Balístico: Dano de projéteis e munição de fogo.
+o	Corte: Dano de lâminas, garras.
+o	Concussivo: Dano de impacto físico e pancadas.
+o	Elétrico: Dano de armas de choque e sistemas elétricos.
+o	Calor: Danos por fogo, explosões, queimaduras e lasers
+o	Sangramento: Dano que continua ao longo do tempo.
+o	Tóxico: Dano por venenos e gases.
+o	Químico: Dano por ácidos e substâncias corrosivas.
+o	Radioativo: Dano por radiação.
+•	Resistências: Na ficha do personagem, haverá espaços dedicados para marcar a resistência contra cada tipo de dano. A Resistência de um personagem será calculada subtraindo o valor de sua Blindagem do dano recebido.
+Incapacitação e Ataques em Membros
+A sua ideia de tornar os efeitos em membros algo ativado por habilidades específicas é genial. Isso transforma o ataque a uma parte do corpo de uma mecânica universal para uma tática especializada.
+•	Ataques Direcionados: Certas habilidades, armas ou Cromados terão a capacidade de atingir um membro específico do oponente (pernas, braços, tronco, cabeça). Esses ataques podem causar efeitos adicionais, como derrubar o oponente, incapacitar um braço para que ele não consiga usar uma arma, ou um ataque na cabeça que pode causar uma penalidade de teste por um turno.
+•	Foco no Combate: Essa mecânica permite que o foco do jogo continue na Resistência geral, mas recompensa a especialização tática e as escolhas do jogador. O combate se torna um jogo de xadrez: você pode ir para o dano puro, ou tentar incapacitar o oponente de forma estratégica.
+________________________________________
+Ficha do Personagem: O Seu Cartão de Visita
+Para acomodar todas essas novas mecânicas, a ficha do personagem deve ter espaços dedicados para os seguintes atributos:
+•	Modificador Total de Ataque: Um espaço para calcular e anotar o bônus final de acerto do seu personagem.
+•	Modificador Total de Defesa: Um espaço para calcular e anotar bônus de esquiva e blindagem.
+•	Chance de Crítico Total: O espaço para o cálculo final da chance de acerto crítico do personagem.
+•	Resistências Específicas: Uma área para anotar o valor de resistência contra cada tipo de dano.
+Acredito que esta é a mecânica de combate que você visualizou: direta, impactante, e tática, mas sem a burocracia de microgerenciamento.
+
+4. Equipamentos e Tecnologia de Campo
+Em Sampa City, sua vida depende do que você tem na mão e do que está sob a sua pele. Equipamentos não são luxo; são a sua extensão, a sua segunda natureza. Este capítulo é um guia para as ferramentas de sobrevivência que mantêm você vivo nas ruas de neon.
+________________________________________
+Armas e Armaduras
+A sua arma é mais do que um meio de causar dano; ela é uma declaração. O design, o som, o visual - tudo isso reflete o seu estilo.
+•	Pistolas: Pequenas, versáteis e fáceis de esconder. Armas ideais para o dia a dia, com dano baixo a médio. A maioria dos modelos corporativos são discretos, enquanto as versões Neons são customizadas com luzes e pinturas berrantes.
+•	Submetralhadoras: Ideais para combates de curta e média distância, causando uma chuva de balas. São ruidosas e perigosas, perfeitas para tiroteios em becos.
+•	Rifles de Assalto: O armamento padrão de Corpes e Milicianos. Armas que causam dano alto e têm alta cadência de tiro, sendo ideais para confrontos de longa distância.
+•	Escopetas: Causam dano massivo de perto, podendo ser a diferença entre a vida e a morte em um confronto direto.
+•	Armas Brancas: Lâminas, facas e cacetetes, muitas vezes aprimorados com tecnologia para causar dano extra. São silenciosas e letais.
+Armaduras e Blindagem A blindagem não é apenas sobre proteção, mas sobre o quanto você está disposto a se envolver.
+•	Roupas Blindadas: Casacos, jaquetas e calças com blindagem discreta. Não oferecem grande proteção, mas são ideais para se misturar na multidão.
+•	Colete de Combate: Oferece uma proteção moderada, mas a visibilidade do colete pode te dar um status de combatente, o que pode tanto ser uma vantagem quanto um problema.
+•	Armadura Pesada: Armaduras de combate que oferecem a maior proteção, mas que restringem os movimentos e te dão um visual agressivo, que não passa despercebido.
+________________________________________
+Equipamentos e Utilitários
+O sucesso de um "corre" muitas vezes não está na sua arma, mas nos itens que você traz consigo.
+•	Cyberdeck: A ferramenta essencial de um Quebra-Rede, usada para se conectar ao ciberespaço e rodar programas.
+•	Kits de Reparo: Ferramentas para consertar armas, veículos ou Cromados.
+•	Kit Médico: Contém bandagens, analgésicos e seringas para curar ferimentos.
+•	Dispositivo de Comunicação: Permite que os personagens se comuniquem e acessem a rede de informações.
+•	Bio-chips e Softwares: Programas para serem usados em Cyberdecks ou em implantes para fornecer habilidades adicionais.
+________________________________________
+Tecnologia de Campo: Obstáculos e Ferramentas
+A cidade é um campo de batalha, e a tecnologia está em todos os lugares.
+•	Sistemas de Vigilância: Câmeras, sensores de movimento, escutas e microfones que monitoram áreas de segurança. Eles podem ser desativados ou hackeados com um Teste de MENTAL (Hacking) ou um Teste de TÉCNICA (Eletrônica).
+•	Torretas e Drones: Defesas automatizadas que protegem áreas de alta segurança. Um Quebra-Rede pode tentar hackear seu sistema de controle para desativá-los ou reprogramá-los.
+•	Geradores e Painéis de Controle: A fonte de energia e o cérebro de um local. Destruir um gerador pode causar um apagão, enquanto hackear um painel de controle pode abrir portas, desligar luzes e acionar alarmes.
+•	Veículos: Carros autônomos e veículos voadores patrulham as ruas. O roubo de um veículo pode ser um "corre" de alto risco, pois exige um Teste de VELOCIDADE (Pilotagem).
+
+
+5. Mecânicas de Implantes Cibernéticos e Cromados
+Em Sampa City, o corpo humano é apenas um ponto de partida. Os cromados são a próxima etapa da evolução, mas a Taxa de Metal é o preço de ser mais do que humano. Este capítulo aborda a mecânica de implantes cibernéticos, suas consequências e a forma como eles podem ser instalados.
+________________________________________
+A Taxa de Metal: O Preço da Alma
+Cada implante cibernético tem uma Taxa de Metal, que é o seu custo em sanidade. Quanto mais metal você tiver em seu corpo, mais você perde o contato com a realidade. A Taxa de Metal é um valor fixo, especificado na descrição de cada implante. O valor de Mental do personagem é o seu limite de Taxa de Metal no início do jogo, mas esse limite pode ser aumentado com o tempo e com o treino.
+•	Exemplo: Um braço cibernético pode ter uma Taxa de Metal de 3. Se o seu personagem tiver 4 de Mental, ele pode instalar o braço sem problemas. Mas se ele já tiver 3 de Taxa de Metal de outros implantes, o braço o levará ao limite.
+Psicose Cibernética: O Risco de Viver no Limite
+Quando um personagem ultrapassa o seu limite de Taxa de Metal, ele pode sofrer de Psicose Cibernética, uma condição que pode levar à loucura e à violência. A cada novo implante que leva o personagem ao limite, o mestre pode exigir um Teste de Mental difícil. Em caso de falha, o personagem pode sofrer de uma crise psicótica, que pode incluir paranoia, alucinações ou um ataque de raiva incontrolável.
+•	Consequências do Feedback Humano: Se um Quebra-Rede for pego por uma IA de defesa, ele pode sofrer um Feedback Humano, que se manifesta como dano físico ou mental. Um Feedback Humano pode causar dano direto na Resistência do personagem, atordoá-lo ou até mesmo nocauteá-lo.
+________________________________________
+Tipos de Implantes e Cromados
+•	Implantes de Combate: Melhoram a sua capacidade de combate, seja aumentando o dano de suas armas ou permitindo que você instale lâminas retráteis nos seus braços.
+•	Implantes de Sentido: Melhoram seus sentidos, permitindo que você veja no escuro, ouça conversas à distância ou se conecte a redes de informações.
+•	Implantes de Movimento: Melhoram sua velocidade, agilidade e sua capacidade de pular e escalar.
+•	Implantes de Aprimoramento: Permitem que você se conecte a sistemas eletrônicos e manipule tecnologia com a mente.
+•	Implantes Estéticos: Modificam a sua aparência para se encaixar em uma estética Corpe ou Neon.
+Instalação e Manutenção
+A instalação de um implante é um procedimento médico arriscado, que requer um Teste de Técnica (Implantação Cibernética). Um cirurgião de rua pode não ter as ferramentas e a habilidade de um cirurgião corporativo, e uma falha pode causar dano permanente ou até mesmo a morte. A manutenção é igualmente importante, e um implante pode falhar se não for cuidado.
+
+
+6. O Ciberespaço: A Dimensão Digital
+Em Sampa City, o mundo real é apenas metade da história. A outra metade está embutida nas paredes, nos cabos e no próprio ar, em uma dimensão digital que é tão perigosa quanto o asfalto. Esta é a dimensão do ciberespaço, onde os Quebra-Redes vivem, lutam e morrem.
+________________________________________
+A Teia Digital
+A sociedade inteira está ligada a uma vasta rede de informações, a Teia Digital. O governo, as corporações, os serviços de saúde, os bancos e até a vida pessoal de cada cidadão são monitorados e armazenados em algum lugar do ciberespaço.
+•	O Mundo na Ponta dos Dedos: Um Quebra-Rede pode navegar por essa teia para conseguir informações, roubar dados, hackear sistemas ou até mesmo influenciar o mercado de commodities de Sampa City. Para a maioria das pessoas, a Teia Digital é uma ferramenta. Para os Quebra-Redes, é um playground, uma fonte infinita de oportunidades.
+•	O Risco da Conexão: A cada conexão, o Quebra-Rede se expõe ao risco de ser detectado e atacado por Fortalezas de Dados (IA's de defesa) ou por outros Quebra-Redes que trabalham para o lado oposto.
+________________________________________
+O Quebra-Rede: Um Vaso de Guerra Digital
+O Quebra-Rede é um dos Cromados mais especializados e perigosos. Eles não lutam com armas, mas com o poder da mente e com o controle da informação. Suas habilidades e ferramentas são a sua força, e a sua agilidade mental é a sua arma mais letal.
+•	O Cyberdeck: A ferramenta essencial de um Quebra-Rede. É um computador de alta potência, mas em formato de mochila. É através dele que o Quebra-Rede se conecta à Teia Digital.
+•	Plaquetas de Hack: Programas, ou "mágicas digitais", que um Quebra-Rede usa para invadir sistemas. As plaquetas de hack são o equivalente a armas e armaduras no ciberespaço.
+Minijogo de Hack e Invasões
+As invasões de sistemas em CyberFunk são um minijogo tático e de alta tensão. Quando um Quebra-Rede tenta invadir um sistema, o Mestre coloca um mapa da rede de defesa da Fortaleza de Dados (a rede pode ser vista como um mapa com diferentes nós interconectados) e cada nó é uma barreira a ser superada.
+•	Objetivo: O Quebra-Rede precisa navegar por essa rede para alcançar o núcleo do sistema (o Núcleo de Dados) para roubar ou apagar informações.
+•	Barreiras de Segurança: Cada nó pode ser um sistema de segurança, como um firewall (que requer uma rolagem de dados para ser ultrapassado), um sistema de alarme ou uma IA de Combate.
+•	Feedback: Cada vez que um Quebra-Rede falha em uma rolagem, ele sofre um Feedback Humano, que se manifesta como dano físico ou mental.
+
+7. Sampa City e as Zonas de Influência
+Em CyberFunk, a cidade é um personagem por si só. Sampa City não é apenas um lugar, é um organismo vivo, uma colcha de retalhos de tecnologia e decadência que pulsa com uma energia caótica. Este capítulo é o seu guia para o coração do universo de CyberFunk, detalhando os distritos, a dicotomia social e a economia que moldam a vida de cada cromado.
+________________________________________
+Distritos de Sampa City
+A cidade é um reflexo direto da sociedade: as zonas de poder se erguem acima do caos, e a vida de um Corpe é um universo de distância da vida de um Neon.
+•	Centro Corporativo (O Vidro): O coração da megacorporação. O ar é limpo e a segurança é pesada. Arranha-céus de vidro se estendem até o céu, abrigando escritórios, apartamentos de luxo e laboratórios de pesquisa. Os Cromados que entram aqui geralmente o fazem para missões de infiltração de alto risco. O solo é pavimentado, e o fluxo de tráfego é controlado por IAs.
+•	Favelas Verticais (As Torres): Milhões de pessoas vivem nas favelas que cresceram verticalmente, subindo as laterais dos prédios abandonados. É um labirinto de metal, concreto e luzes de neon. Aqui, a lei é das gangues, e a moeda de troca é a reputação. As ruas são caóticas, com mercados ilegais, bares clandestinos e clínicas de Cromado de fundo de quintal.
+•	Zona Industrial (A Fumaça): Uma área de galpões abandonados, fábricas e poluição. É aqui que os Cromados encontram os Mercenários e fazem os "corres" mais sujos. O cheiro de metal queimado paira no ar, e as ruas são cheias de caminhões e veículos de carga. É um bom lugar para conseguir equipamento pesado e contratos de contrabando.
+•	Distrito do Neon (A Rua): Uma área de bares, clubes e entretenimento. É o refúgio dos Neons, um lugar onde a cultura de rua é celebrada. O ar é cheio de música eletrônica e o som de risadas. O grafite cibernético e os outdoors holográficos iluminam a noite, mas a violência nunca está longe.
+•	Zona Perdida: A antiga Porto Alegre, agora engolida pelas águas e controlada pela BioCorp, uma megacorporação especializada em biotecnologia. A área é um labirinto de prédios submersos e pontes que se tornaram portos. A Zona Perdida é o berço de uma nova geração de implantes Cromados e uma fonte de tecnologia única para o mundo.
+________________________________________
+A Dicotomia Social: Corpes vs. Neons
+A sociedade de Sampa City é uma "guerra fria" constante entre duas classes:
+•	Corpes: O topo da cadeia alimentar. Os Corpes vivem em um mundo de luxo e segurança, mas são peões em um jogo de xadrez corporativo. Eles representam a estabilidade e a ordem, mas também a opressão.
+•	Neons: A maioria marginalizada, que vive à beira da sociedade. Os Neons são os rebeldes, os artistas, os punks. Eles representam a liberdade e o caos, mas também a incerteza e a violência.
+________________________________________
+O Estigma e a Cultura Neon
+Em Sampa City, sua aparência é sua identidade. Os Neons usam implantes Cromados com cores berrantes, luzes e designs agressivos, uma subcultura que se opõe à estética discreta e clean dos Corpes. Essa escolha tem suas consequências:
+•	Status de Rua: Um Cromado com um visual Neon ganha status e respeito nas ruas, o que pode abrir portas para contratos e favores.
+•	Penalidades Sociais: Ao mesmo tempo, um visual Neon pode gerar penalidades sociais ao tentar negociar com a alta sociedade Corpe. Eles veem você como um pária, o que pode fechar portas para empregos, negociações e acesso a áreas seguras.
+________________________________________
+Modos de Operação Corpes
+Para o Mestre, entender as corporações é crucial. Elas não são monolíticas; são entidades com suas próprias estratégias, interesses e sistemas de controle.
+•	Estratégias de Controle: As corporações usam a vigilância e o controle para manter a ordem. Elas operam através de redes de informação, IAs, milícias privadas e um sistema de contratos que as mantém no poder.
+•	Serviços e Preços: As corporações cobram por tudo, de água e comida a segurança e informação. Os preços variam de acordo com o distrito, e os Corpes têm acesso a serviços exclusivos que os Neons não têm.
+________________________________________
+Mercado de Commodities
+A economia de Sampa City não é estável; ela flutua com base nas demandas das corporações e nas ações dos Cromados. O Mestre pode usar este sistema para criar missões e oportunidades.
+•	Alga Bio-luminescente: A "realeza" do mercado, comercializada na Zona Perdida. É a base para implantes orgânicos avançados, o que torna seu preço extremamente volátil.
+•	Placas de Silício: Matéria-prima de toda a tecnologia. O preço é relativamente estável, controlado por grandes empresas.
+•	Água Potável: Um luxo. O preço varia drasticamente de distrito para distrito.
+•	Dados: A "moeda" mais valiosa. Os dados podem ser roubados e vendidos para corporações, grupos de notícias ou outros Cromados. O preço depende do valor e da exclusividade dos dados.
+
+
+8. O Guia do Mestre: Jobs e Encontros
+O seu papel como mestre em CyberFunk é ser a própria cidade. Você é a voz no rádio, a luz no beco e o gatilho na mão do seu inimigo. Seu objetivo é apresentar desafios e oportunidades, permitindo que os jogadores vivam a sua própria história. A seguir, apresentamos ferramentas para tornar a sua vida mais fácil e o jogo mais dinâmico.
+________________________________________
+Manchetes e Screamsheets Digitais
+Use Manchetes Digitais para ambientar o jogo. Elas podem ser usadas no início de uma sessão ou quando os jogadores chegam a uma nova área. Elas são a voz do mundo, mostrando o que está acontecendo e como o ambiente está mudando com base nas ações dos jogadores.
+•	Manchete de Notícia na Zona Industrial: "Guerra por Território: Gangues Quebra-eixos e Croma-vias entram em confronto por controle da Zona Industrial. A polícia não responde."
+•	Manchete de Notícia no Centro Corporativo: "Ação de 'Hack': Dados Confidenciais da Megacorp BioCorp são roubados em ataque de Quebra-rede. O Mercado de commodities de Alga Bio-luminescente despenca."
+________________________________________
+Tipos de Missões e o Sandbox
+A beleza do CyberFunk está na liberdade. O mestre pode escolher entre diferentes tipos de missões, permitindo que os jogadores decidam o que querem fazer e como querem jogar.
+•	Jobs (Contratos): Missões com um cliente, um objetivo claro e uma recompensa. Eles podem ser de curta ou longa duração e podem ser o começo de uma campanha maior.
+•	Boatos: Informações que os jogadores podem ouvir em bares, no mercado negro ou em conversas. São pequenas pistas que podem levar a missões secundárias, a um novo "corre" ou a um segredo sobre o mundo.
+•	Ameaças: Conflitos aleatórios que acontecem enquanto o grupo está em trânsito. O mestre pode usar as tabelas de encontros para surpreender os jogadores.
+•	Campanhas: O mestre pode usar missões de longa duração, envolvendo os jogadores em uma história épica, com reviravoltas e personagens importantes, criando ganchos para que os jogadores possam lutar contra uma corporação ou construir um império.
+•	Criação de Império: A mecânica de Sandbox em sua essência. O mestre pode criar um sistema onde os jogadores podem lutar por territórios, dominar áreas e influenciar a economia, tornando-se líderes de uma nova facção ou de uma gangue.
+________________________________________
+Tabelas de Encontros por Distrito
+As tabelas de encontros são uma ferramenta para dar vida ao mundo, permitindo que o mestre role um d100 para gerar um evento aleatório. Aqui estão alguns exemplos de encontros por distrito:
+Tabela de Encontros da Zona Industrial
+d100	Encontro	Descrição
+01-15	Patrulha de Drones	Uma patrulha de drones de segurança ronda a área, buscando por intrusos.
+16-30	Carro com problema	Um carro de entrega de uma corporação parou, e a equipe de segurança está no local, mas um hacker poderia aproveitar a oportunidade.
+31-45	Batalha de Gangues	Duas gangues rivais estão lutando por território. Os jogadores podem se envolver, ajudar uma das facções ou se esconder.
+46-60	Vendedor de Ferro-velho	Um vendedor de peças ilegais se aproxima e oferece peças para Cromados, armas e veículos.
+61-75	Escolta de Caminhão	Um caminhão corporativo está sendo escoltado. O grupo pode tentar roubar a carga, mas corre o risco de ser pego.
+76-90	Ataque de Ciber-animal	Um ciber-animal mutante escapou e está atacando as pessoas na rua.
+91-100	O Mestre decide!	Algo totalmente inesperado acontece. O mestre decide o que é, mas o evento deve ser impactante e mudar o rumo da sessão.
+Exportar para Sheets
+Tabela de Encontros das Favelas Verticais
+d100	Encontro	Descrição
+01-15	Patrulha da Milícia	A milícia local, a força de segurança do distrito, está patrulhando e verificando a documentação.
+16-30	Contrato Anônimo	Um misterioso personagem oferece ao grupo um contrato perigoso.
+31-45	Ataque de Mutante	Um mutante cibernético ataca a área, assustando os habitantes.
+46-60	Vendedor de Drogas Sintéticas	Um vendedor de drogas oferece ao grupo uma nova droga que melhora o desempenho.
+61-75	Resgate de um "Neon"	Uma pessoa do distrito foi sequestrada por uma gangue, e o grupo pode tentar resgatá-la por uma recompensa.
+76-90	Ocultação de Arma	Um membro de gangue esconde uma arma, e o grupo pode encontrá-la e usá-la.
+91-100	O Mestre decide!	Algo totalmente inesperado acontece. O mestre decide o que é, mas o evento deve ser impactante e mudar o rumo da sessão.
+
+Variações de Missões e o Modo Sandbox
+Em Sampa City, a sua jornada não é uma linha reta, mas uma rede complexa de oportunidades. Como mestre, você tem a liberdade de usar missões de diferentes tipos para dar vida ao mundo, e os jogadores têm a liberdade de escolher o seu próprio caminho.
+Jobs e Contratos
+•	Contratos Curtos: Missões com um cliente, um objetivo claro e uma recompensa definida. Podem ser desde roubar dados de uma corporação a eliminar um alvo em um beco. São ideais para sessões rápidas ou para introduzir os jogadores a uma nova área da cidade.
+•	Contratos Longos: Missões que se estendem por várias sessões, com reviravoltas na história, personagens recorrentes e objetivos que exigem mais tempo e planejamento. Estes contratos são perfeitos para desenvolver a trama principal de uma campanha.
+O Modo Sandbox: Sua Liberdade de Escolha
+O "modo sandbox" é a base de CyberFunk. Ele encoraja os jogadores a se afastarem das missões tradicionais e a traçarem o próprio caminho. O mundo é um playground aberto, onde a sua imaginação é o único limite.
+•	Boatos e Fofocas: Informações que os jogadores podem ouvir em bares, no mercado negro ou em conversas. São pequenas pistas que podem levar a missões secundárias, a um novo "corre" ou a um segredo sobre o mundo.
+•	Encontros Aleatórios: Use as tabelas de encontros para surpreender os jogadores. Eles podem ser de diferentes tipos: um tiroteio entre gangues, um mutante cibernético que escapou do laboratório, ou um vendedor de rua que tem uma tecnologia rara.
+Criação de Império: A Ascensão de um Cromado
+Em vez de apenas lutar pela sobrevivência, os jogadores podem lutar para construir um império. Este é o objetivo final de muitos Cromados, e o mestre tem as ferramentas para apoiá-los.
+•	Luta por Território: Os jogadores podem lutar para dominar uma área de Sampa City, enfrentando gangues rivais ou as milícias das corporações. A cada vitória, eles ganham influência e podem começar a cobrar por serviços, criar sua própria milícia, etc.
+•	Aparatos e Facções: O grupo pode criar sua própria facção, com um nome, uma reputação e um conjunto de regras que eles esperam que o seu território siga. Eles podem se tornar uma ameaça para as corporações, e as suas ações podem mudar o rumo da história da cidade.
+•	Investimentos: Os jogadores podem usar suas recompensas para investir em negócios e infraestrutura. Eles podem comprar um bar para usar como uma base, investir em uma empresa de tecnologia para conseguir equipamentos raros, ou financiar uma pesquisa para criar novos implantes.
+Com este capítulo, o guia do mestre está completo, e o sistema tem todas as ferramentas necessárias para os jogadores criarem suas próprias histórias.
+
+________________________________________
+Expansões e Futuras Publicações (DLCs)
+A sua jornada em CyberFunk está apenas começando. Este Guia Básico é a sua porta de entrada para Sampa City, mas o universo que criamos é vasto e cheio de segredos. Como uma grande megacorporação, estamos sempre trabalhando em novas tecnologias e aprimoramentos para o nosso produto.
+Nossas futuras publicações, ou como nós as chamamos, "DLCs", expandirão o mundo do jogo, detalhando o que é apenas sugerido aqui e adicionando novas mecânicas para a sua experiência. Fique de olho nestas próximas expansões que estão já em desenvolvimento:
+________________________________________
+•	Guia de Armas e Tecnologia de Combate: Um catálogo completo de armas e armaduras, incluindo rifles de precisão, metralhadoras, lança-chamas, granadas e armas brancas. A publicação também inclui regras avançadas para modificações de armas, tipos de munição e acessórios de combate.
+•	Guia de Implantes Avançados: Um guia completo para os Cromados. Esta expansão oferece uma lista exaustiva de implantes, incluindo os mais raros, perigosos e caros. A publicação inclui regras para implantes de órgãos, aprimoramentos de habilidades e novos sistemas de Taxa de Metal.
+•	O Guia das Facções e Corporações: Uma visão detalhada das gangues, milícias e corporações que controlam Sampa City. A expansão detalha as suas agendas, as suas estratégias e a sua relação com os Neons. O livro inclui novas missões, regras para se juntar ou lutar contra as facções, e novos tipos de "corres".
+•	Novas Localidades e Mapas: Expanda o seu mapa para incluir novas áreas de Sampa City e cidades vizinhas, com detalhes sobre as suas culturas, desafios e oportunidades. A publicação inclui novos mapas, encontros aleatórios, e novas regras para navegar em cada novo local.
+•	Regras de Gerenciamento de Base e Império: Um guia para os mestres e jogadores que querem focar no modo Sandbox. A expansão oferece regras detalhadas para gerenciar uma base, recrutar NPCs, lutar por territórios e construir um império.
+•	Expansões Narrativas: Histórias completas para os mestres que querem levar seus jogadores em uma jornada linear. Cada expansão é uma campanha, com uma trama principal, personagens importantes e reviravoltas na história.
+Obrigado por nos acompanhar na criação deste universo. Que seu "corre" seja lucrativo e sua Taxa de Metal baixa. Boa sorte, Cromado.
+
+
+CRIAÇÃO DO MUNDO
+
+- MOVIMENTAÇÃO: pontos de metrô que facilitam a movimentação personagens iniciais, taxa única para entrar na estação (que estão espalhadas pelo mapa), e possuem estaçoes fixas. Sem encontros dentro dos metrôs, ou então alguns com baixíssimo risco.
+- Táxi: Aluguel caro, mas permite ir de um ponto A até um ponto B em maior segurança (os encontros são de tabela especial, e acontecem a cada 1,5km percorridos, e são de menor periculosidade, muito difícil acontecer encontro de assaltos ou combate de carros. O táxi leva até o ponto exato, evitando encontros de rua
+- Carro comprado: habilita a movimentação livre para qualquer ponto (percorrível por um automóvel, claro). Necessita uma garagem, e possui implantes que permitem o controle remoto dos carros como com o delamain (ele entrega o carro rapidamente no ponto pro personagem, se ele tiver o implante)
+- Aluguel de carro: Permite um carro por um dia. Paga taxa fixa, e tem indenização caso seja destruído ou danificado, cobrado diretamente dos créditos do jogador contratante. Tem taxa mais elevada, mas permite a movimentação livre como um carro normal, durante um dia.
+- Detalhe: Gasolina, gasta a cada x km rodados, e tem que ser reabastecido, diretamente em postos pela cidade.
+- A pé: movimentação mais difícil e demorada. Muitos encontros, a cada duas quadras, algo assim, e com taxa de periculosidade elevada (chance de encontrar até cyberpsychos).
+- veículos esportivos: bicicletas, rollers, skates, etc., podem ser obtidos, e permitem uma movimentação a pé, porém mais rápida: quer dizer que anda de duas em duas quadras, o que faz sempre ignorar 1 encontro. São estigmatizados, e mais utilizados por neons.
+
+	CONTRATOS: permitem um boost mais rápido de dinheiro e implantes. Por exemplo, pode ter jornais (os sheets digitais da mecânicas que estamos usando), que são utilizados dentro da própria mecânica pro mestre, ele pode sortear em uma tabela, no começo do jogo ou uma em cada sessão de jogo, mostrando contratos sendo oferecidos para o personagem, para fecharem com as big techs. Nesses chamativos, poderiam ter várias propostas lucrativas, algumas mais baixas contendo só pagamento em dinheiro, algumas só com implantes, e algumas com dinheiro e implantes. Elas são geradas aleatoriamente, podendo ser mais benéfico a sorte ou não. Mas os personagens, através de contato direto (uma mecânica aqui), podem tentar negociar algum encarte específico. Para isso, pode ter uma mecânica dele ter que ir até a corporação, e tentar conseguir com reputação, e habilidades de negociação, aquele contrato. É uma maneira de obter contratos específicos de forma direta. Caso contrário, eles ainda podem aparecer, mas de forma aleatória (e se não forem aceitos, são expirados, mas podem aparecer denovo depois, é aleatório).]
+-Porem, os contratos são vitalícios (muita embora não haja nem letras pequenas explicando isso). Desertar de uma big tech após ter se beneficiado de seus serviços, dinheiro e implantes, é declarar sua sentença de morte: eles colocarão um prêmio à cabeça de qualquer um ou grupo de desertores, e serão classificados como cyberpsychos. Fugir deles é quase impossível: eles possuem detectores cyberespaciais nos seus implantes, permitindo a localização (muito embora, alguns hacks de trilha rede consigam queimar esse algoritmo, fechando a localiza); além disso, uma vez na lista negra de recompensas das big corpes, eles sempre serão caçados: mesmo após vencerem alguns confrontos, a big corpes se reorganizará e estará sempre nos pés deles, tentando com novas tecnologias, forças, etc., de formas sazonais. Até mesmo ataques diretos nas próprias bases, etc., então fugir de uma big tech, é também assinar uma mecânica de jogo nova: lista negra de big corpe, sendo caçados constantemente.
+
+	A outra opção: OS CORRE; Aqui, os personagens conseguem atuar mais como “mercenários”, ou sem ter que colocar a própria alma à venda. Se tratam de serviços rápidos (ou não) a serem concluídos pelos jogadores, seja de assaltos, roubos, sequestros, assassinatos específicos, caçadas de cyberpscyhos, contrabando, entrega de contrabando, tráfico de drogas, tráfico de armas, resgate de pessoas, invasão de sistemas fechados (hack), roubo de cargas e mercadorias, roubo de dados em corpes, 
+Esse tipo de serviço, é passado por membros e lideres de gangues, obtido aleatoriamente ao explorar nas ruas, dado de forma autônoma (sem exigir contrato), por uma corpe, obtido através de rumores em bares, etc., ou seja, é a “mecânica rua” do jogo, ela vai trazer uma forma dos personagens iniciais, marginalizados, tentarem subir na vida do começo, sem terem que vender a alma pro diabo (corpes). Entretanto, essas são atividades arriscadas. O nível de dificuldade, pode variar, e nem todos os serviços serão para o nível deles pegarem. Eles vão ter que ter muito mais sapiência pra sobreviver e crescer por aqui: as oportunidades existem, o dinheiro também, mas da mesma forma, o risco (até porque, eles perdem todo o aparato estrutural de uma corpe, como implantes, dinheiro, acessibilidade a sistemas e carros por exemplo, segurança maior, contatos corporativos, etc., o que dá mais estrutura inicial para eles começarem).
+A decisão, é dos jogadores: eles devem definir se irão seguir com o apoio das corpes (e depois desertarem, ou não), ou se tentarão o árduo caminho de subirem na vida pelos corres. 
+Atenção: os corres, também chamam mais atenção da polícia. Então, quem seguir por esse caminho, irá estar ativando mais o sistema de SVRC, podendo até chegar ao ponto de ficar como procurado (eventualmente, evoluindo para uma caçada da arasaka ou militech kkkkk)
+
+
+
+
+
+
+TERMOS E GÍRIAS
+	MENÓ – Termo das ruas, para se referenciar aos nascidos na favela; equivalente a “tchumba”
+
+•	Lâmina-funk: Um nome que celebra o nosso estilo musical e o seu modo de luta.
+•	Rasga-piso: Um termo que descreve a sua habilidade em combate e a sua atitude de rua.
+
+A Grande Queda e a Ascensão das Megacorporações
+A história de Neo-Brasil não começou com um cataclismo repentino, mas com uma série de eventos interligados que, ao longo de décadas, corroeram as estruturas do Estado e pavimentaram o caminho para o domínio corporativo.
+A Ascensão das Cidades-Estado e a Era do Neon
+Com a dissolução final do Estado, as corporações se tornaram as novas potências. Elas dividiram o antigo território brasileiro em zonas de influência. As cidades que aceitaram a privatização se tornaram as Cidades-Estado que conhecemos hoje, como Neo-Sampa.
+As corporações investiram em uma nova era tecnológica. A biotecnologia e os implantes cibernéticos se tornaram a nova corrida do ouro. Para controlar a população e manter a ordem, elas desenvolveram uma rede de vigilância onipresente, que é a base do Sistema de Vigilância e Resposta Corporativa (SVRC).
+O neon e a tecnologia se tornaram os novos símbolos do poder, mas a favela, com sua resiliência e cultura única, se adaptou. A tecnologia de ponta se misturou com a gambiarra e o estilo de rua, criando o visual de favela neon.
+Esse é o pano de fundo que explica por que a sociedade se tornou o que é: não por um evento único, mas por uma série de fracassos e decisões que levaram a um novo e perigoso paradigma.
+
+A Dinâmica de "Corpes vs. Neons"
+A sociedade de Neo-Sampa é dividida por uma linha invisível, mas impenetrável.
+De um lado, estão os Corpes: os funcionários, executivos e agentes das megacorporações. Eles vivem nas imponentes cidades de vidro, nos distritos de alta segurança, e suas vidas são regidas pelo lucro e pela ambição. A cultura deles é a do corporativismo, da eficiência e do luxo tecnológico. Eles têm acesso aos melhores implantes e à segurança garantida pelo SVRC, mas vivem em uma jaula dourada, com pouca liberdade real.
+Do outro lado, estão os Neons: os marginalizados, os sem-emprego, os artistas e os rebeldes. Eles habitam as favelas verticais e os bairros de rua, onde a tecnologia se mistura com a cultura popular e a gambiarra. A cultura deles é a do hip-hop, do grafite cibernético e de um senso de comunidade forjado na adversidade. Eles são livres, mas a liberdade tem um preço, pois vivem à mercê da violência de gangues, de ciberpsicopatas e da opressão das corporações.
+O jogo se baseia neste conflito. As missões dos Corredores surgem nas fissuras dessa sociedade. Seja roubando dados de uma corporação para uma milícia de rua, ou trabalhando para um executivo que busca sabotar um rival, a sua vida é um reflexo direto dessa guerra social. O objetivo final dos Neons é buscar melhores condições de vida, mas a única forma de fazer isso é através do trabalho sujo que o sistema oferece.
+________________________________________
+3. O Sistema de Regras: A Vida é um Teste
+O mundo de CyberFunk é imprevisível. Para saber se uma ação tem sucesso, você vai precisar do seu conjunto de dados e das regras. A vida é um teste, e aqui estão as ferramentas para você se dar bem.
+A Mecânica do d%
+A base do sistema de regras é a rolagem de um d100 (dois dados de dez lados) para resolver qualquer ação. O objetivo é sempre rolar um número igual ou menor que o valor de um de seus atributos ou perícias.
+•	Valores de Teste: Seu valor de atributo é multiplicado por 10 para criar o seu valor de teste em porcentagem. Por exemplo, se seu atributo Técnica é 4, seu valor de teste é 40%.
+•	Ações e Dificuldades:
+o	Teste Fácil: O valor de teste é dobrado.
+o	Teste Normal: O valor de teste é usado sem modificações.
+o	Teste Difícil: O valor de teste é reduzido pela metade.
+Turnos e Ações
+Um turno de jogo representa um breve período de tempo, onde cada personagem tem a chance de agir.
+•	Ação Principal: A ação principal que o personagem executa em um turno. Pode ser atacar, usar uma habilidade, hackear um sistema, etc.
+•	Ação de Movimento: O personagem pode se mover até seu limite de velocidade por turno.
+•	Ação Rápida: Uma ação rápida, como sacar uma arma ou interagir com um item.
+•	Iniciativa: A ordem em que os personagens agem é determinada por um teste de Agilidade no início do combate.
+
+
+-=-=-=-=-=-=-=-=-=-=--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-´=-=-=-=-=-=-=-=-=-=-=-=
+
+Ótimo. Sua ideia de usar o termo "Neon" é um toque de mestre. Ele encapsula perfeitamente a estética e a ideologia dos "Corredores", criando uma subcultura que se opõe diretamente ao mundo limpo e corporativo. A partir de agora, o "Neon" é a nossa gíria para os personagens que vivem e se destacam nas favelas e ruas, misturando a tecnologia com um estilo de vida marginal.
+Vamos prosseguir para o segundo tópico, focando na criação do personagem, a sua história no neon.
+________________________________________
+2. Criação de Personagem: Sua História no Neon
+O mundo te esqueceu, mas a sua história começa aqui. Em Neo-Sampa, você não é um número no sistema; você é um Neon. Sua jornada é definida por suas escolhas: o que você faz, por que você faz e, por fim, como você molda o seu corpo e a sua mente para sobreviver.
+A criação do seu personagem em CyberFunk se resume a três passos principais: a escolha do seu Caminho, a sua Classe e a distribuição dos seus Atributos.
+Escolha do Caminho
+Seu Caminho é a sua bússola moral e narrativa. Ele define o propósito do seu grupo e o tipo de história que você vai viver. Não é uma profissão, é uma ideologia. Escolha o seu.
+•	O Caminho do Rebelde: Você luta para derrubar o sistema que o oprime. Sua missão é desmantelar o poder das corporações, desmascarar conspirações e incendiar a revolução. A vida é dura e os recursos são escassos, mas o ideal vale o sacrifício.
+•	O Caminho do Corporativo: Você joga o jogo dos ricos. Suas missões acontecem nos arranha-céus, em meio à traição, espionagem industrial e guerras de mercado. Você pode não ter a liberdade, mas tem acesso a poder, dinheiro e tecnologia de ponta.
+•	O Caminho dos Libertinos: Você não se importa com a guerra entre o sistema e a rebelião. Sua única meta é a liberdade. Sua jornada é sobre sobreviver, coletar recursos e, talvez, construir um santuário para você e para o seu grupo longe da influência das corporações.
+•	O Caminho do Mercenário: Você vive para o trabalho, e seu trabalho é a sua vida. Sua lealdade é para o melhor pagador, e seus contratos são sua única lei. Você pode ser o mais habilidoso, mas também o mais solitário, vivendo em um mundo onde a confiança é um luxo que você não pode pagar.
+Escolha da Classe
+Sua Classe é o seu papel funcional no jogo, o que você sabe fazer de melhor. A escolha da sua classe não limita seu caminho, apenas define sua especialização e as suas habilidades iniciais. Um Soldado pode ser tanto um agente de segurança corporativo quanto um guerrilheiro rebelde.
+•	Soldado: Especialista em combate armado e táticas de campo.
+•	Hacker: O mestre das redes, especializado em invasão e roubo de dados.
+•	Engenheiro: Construtor e reparador, essencial para a manutenção do grupo.
+•	Trader: Um negociador habilidoso, que consegue vantagens em qualquer mercado.
+•	Nômade Digital: O mestre da sobrevivência, que conhece os segredos do mundo exterior.
+•	Gangster: O especialista em combate de rua e atividades ilícitas.
+•	Caçador de Recompensa: O rastreador implacável, focado em encontrar e capturar alvos.
+•	Artista Marcial: Um combatente letal em combate corpo a corpo.
+•	Miliciano: Um estrategista de campo, que domina o controle de território.
+•	Cientista: Um gênio da biotecnologia e novas tecnologias.
+Atributos e Pontos de Nível
+Seu personagem começa no Nível 1. Cada personagem tem 1 ponto em cada um dos seis atributos, mais 9 pontos para distribuir como quiser, com um máximo de 6 pontos em qualquer atributo no início.
+•	FORÇA: Força e resistência física.
+•	AGILIDADE: Agilidade e reflexos.
+•	TÉCNICA: Habilidade e destreza.
+•	COGNIÇÃO: Inteligência e raciocínio.
+•	SOCIAL: Carisma e negociação.
+•	SORTE: O atributo que pode mudar o destino.
+Você ganha 1 ponto de atributo por nível para distribuir como quiser. No nível 3, você desbloqueia as habilidades de Aprendiz, e a cada 3 níveis, uma nova categoria de habilidades é desbloqueada, levando-o a se tornar um mestre em sua área.
+Agora que você sabe como criar seu personagem, está pronto para as regras. O que acha de seguirmos para o próximo tópico, O Sistema de Regras: A Vida é um Teste?
+
+-=-=-=-=-=-=--=-=-=-=-=-==--=-=-=-=-==-=-=-=-=-=-=-=--==--=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+GUIA DE PERÍCIAS
+
+Você está certo. As perícias são a espinha dorsal do sistema de regras, o que realmente permite que os personagens interajam com o mundo. Sem elas, os atributos seriam apenas números. A sua solicitação é fundamental para a profundidade do jogo.
+Vamos adicionar um novo subtópico para as perícias.
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+________________________________________
+4. Combate e Conflito
+A violência é a linguagem universal nas ruas de Neo-Sampa. Seja um tiroteio em um beco sujo ou um confronto tático em um arranha-céu, entender as regras de combate é crucial para a sobrevivência.
+Iniciativa e Ordem de Turno
+O combate começa quando a tensão explode em violência. Para determinar quem age primeiro, todos os personagens envolvidos, sejam eles jogadores ou NPCs, fazem um Teste de AGILIDADE.
+•	Rolagem: Cada personagem rola um d100 e tenta tirar um valor igual ou menor que seu Valor de Teste de AGILIDADE.
+•	Ordem: Aquele que obtiver o resultado mais baixo na rolagem (o que significa uma ação mais rápida) age primeiro. Os outros agem em ordem crescente de resultado.
+•	Empate: Em caso de empate, o personagem com o valor de AGILIDADE mais alto age primeiro. Se o empate persistir, os personagens agem simultaneamente.
+A ordem de iniciativa se mantém a mesma para todos os turnos de combate, a menos que uma ação específica mude a ordem.
+Ações de Combate
+Em seu turno, um personagem pode realizar uma Ação Principal, uma Ação de Movimento e uma Ação Menor.
+•	Ação Principal: É a ação mais importante do turno. Pode ser:
+o	Atacar: Tentar atirar em um inimigo, golpeá-lo com uma arma de corpo a corpo ou usar uma habilidade ofensiva.
+o	Defender: Focar em evitar ataques, ganhando um bônus em sua Blindagem ou em futuros testes de esquiva.
+o	Usar Habilidade: Ativar uma habilidade de sua classe ou de um implante cibernético.
+o	Interagir: Usar um item de forma complexa, como ativar um painel de segurança ou hackear um sistema.
+•	Ação de Movimento: Permite que o personagem se mova até seu limite de velocidade por turno. Correr, andar e manobrar estão inclusos.
+•	Ação Menor: Uma ação rápida que não exige muito tempo ou esforço. Sacar uma arma, se agachar para cobertura ou pegar um objeto do chão são exemplos.
+Testes Resistidos em Combate
+O combate é a principal situação onde os Testes Resistidos entram em jogo.
+•	Ataque: Quando você ataca um inimigo, a chance de sucesso é de 50%. A esse valor, você soma o bônus de acerto da sua arma e o seu Valor de Teste de TÉCNICA. Por fim, você subtrai a Blindagem do alvo e outros bônus de defesa que ele possua.
+•	Dano: Se o ataque for bem-sucedido, o dano é calculado com base na arma e em qualquer habilidade adicional. O dano então é subtraído da Resistência do alvo.
+Essa estrutura permite que o combate seja rápido, mas com espaço para estratégia. Cada acerto tem peso, e a vida é um recurso precioso que pode ser rapidamente perdido.
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+Testes Resistidos em Combate
+O combate é a principal situação onde os Testes Resistidos entram em jogo.
+•	Ataque: Quando você ataca um inimigo, a chance de sucesso é de 50%. A esse valor, você soma o bônus de acerto da sua arma e o seu Valor de Teste de TÉCNICA. Por fim, você subtrai a Blindagem do alvo e outros bônus de defesa que ele possua.
+•	Dano: Se o ataque for bem-sucedido, o dano é calculado com base na arma e em qualquer habilidade adicional. O dano então é subtraído da Resistência do alvo.
+Essa estrutura permite que o combate seja rápido, mas com espaço para estratégia. Cada acerto tem peso, e a vida é um recurso precioso que pode ser rapidamente perdido.
+
+
+
+O equipamento é a sua segunda pele em Neo-Sampa. Nas ruas, você não sobrevive com a sorte; você sobrevive com o que está na sua mão. E, na favela cibernética, a linha entre a ferramenta e a arma é tênue.
+Aqui está a lista inicial de armas, armaduras e utilitários que servem como a base do jogo, itens que um Corredor/Runner iniciante pode encontrar no mercado negro ou em lojas de beira de estrada.
+________________________________________
+5. Armas e Equipamentos
+Armas Comuns
+As armas são a principal ferramenta de qualquer Corredor. Elas vêm em uma variedade de tipos, cada um com sua própria função tática e tipo de dano.
+•	Pistolas: Pequenas, confiáveis e fáceis de esconder. Ideais para quem precisa de uma arma discreta.
+o	Pistola 9mm: O padrão. Comum em todos os distritos.
+o	Pistola Pesada: Mais poderosa, mas mais difícil de esconder.
+•	Submetralhadoras (SMG): Armas de fogo com alta cadência de tiro, perfeitas para combates de curta distância.
+o	SMG de Rua: Adaptada e modificada, comum entre gangues.
+•	Rifles de Assalto: Armas de longo alcance com poder de fogo devastador.
+o	Rifle de Assalto Básico: O padrão para soldados e milicianos.
+•	Espingardas: Destruidoras a curta distância, mas inúteis em longas.
+o	Espingarda de Cano Serrado: Popular entre os Gângsteres para emboscadas.
+•	Armas Brancas: Simples, silenciosas e letais.
+o	Faca: Pequena e fácil de esconder, essencial para combate corpo a corpo e para o dia a dia.
+o	Machete: Uma arma bruta e intimidadora, perfeita para a luta nas favelas.
+o	Tacape: Um pedaço de cano ou bastão, perfeito para intimidação e causar dano físico.
+Armaduras e Vestuário
+A proteção não é um luxo, é uma necessidade. Em Neo-Sampa, a blindagem pode estar em coletes, jaquetas e até mesmo em capuzes.
+•	Jaqueta de Couro Blindada: Oferece uma proteção leve, mas é estilosa e fácil de usar. Confere Blindagem Balística e Cortante baixa.
+•	Colete de Aço: Oferece uma proteção média, mas é visível e limita a VELOCIDADE. Confere Blindagem Balística e Cortante média.
+•	Jaqueta Tática (de Miliciano): Uma jaqueta cheia de bolsos e proteção extra. Confere Blindagem Balística alta.
+•	Capuz Térmico: Um capuz de tecido com sensores de temperatura embutidos, usado por Corredores para evitar detecção por câmeras e drones. Confere Blindagem Balística e Térmica baixa.
+Equipamentos e Utilitários
+O que faz um Corredor ser um Corredor não é só o que ele carrega, mas como ele se vira.
+•	Kit de Socorro de Rua: Contém ataduras, anti-séptico e algumas pílulas de dor. Essencial para tratar ferimentos leves em campo.
+•	Kit de Alpinismo Urbano: Cordas, ganchos e ímãs para escalar prédios e estruturas.
+•	Ferramentas de Arrombamento: Chaves de fenda, alavancas e ganzuas, usadas para abrir fechaduras e painéis.
+•	Kit de Mecânica: Ferramentas para reparo de veículos e modificações de armas.
+•	Deck de Gambiarra: Um computador de mão, improvisado com peças de sucata, que permite realizar hacks simples.
+o	Nota: Este é o equivalente para a nossa mecânica do Cyberdeck (abordaremos o tema quando for a hora de desenvolver o cyberespaço).
+•	Mochila Térmica: Uma mochila com isolamento térmico, usada por entregadores. É a ferramenta perfeita para contrabandear itens sensíveis a temperatura, como órgãos ou drogas.
+•	Chip de Contato Pré-pago: Um chip de celular descartável, perfeito para fazer ligações sem rastreamento.
+•	Binóculos de Visão Noturna: Um item simples, mas útil para o reconhecimento noturno.
+•	Granada de Fumaça: Ideal para fugas ou para desorientar o inimigo.
+Essa lista é apenas a ponta do iceberg, mas ela dá a base necessária para um Corredor iniciar sua jornada.
+
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+
+Sim, a mecânica de implantes é o que dá a CyberFunk sua alma e seu perigo. É a fusão de carne e máquina, e essa união deve ter consequências profundas. Vamos criar um sistema que reflita a busca pelo poder e o preço de perder a própria humanidade.
+________________________________________
+6. Mecânicas de Implantes Cibernéticos e Cromos
+Em Neo-Sampa, o cromo é o novo osso. Implantes cibernéticos, ou "cromos", são a forma mais comum de aprimorar o corpo. Eles oferecem vantagens incríveis, mas a cada instalação, você paga um preço, não apenas em dinheiro, mas em sanidade e em sua própria humanidade.
+A Taxa de Metal: O Preço da Alma
+Cada implante que um personagem instala adiciona uma quantidade de Taxa de Metal a uma barra de 1 a 100. Esse valor não representa o peso físico do metal em seu corpo, mas o quanto você está se afastando de sua essência humana.
+•	Acúmulo: Implantes comuns adicionam uma quantidade menor de Taxa de Metal (ex: 5-10 pontos), enquanto implantes avançados e bizarros adicionam muito mais (ex: 20-40 pontos).
+•	Limiar de Sanidade: O limite de Taxa de Metal de um personagem é igual ao seu Valor de Teste de COGNIÇÃO. Por exemplo, um personagem com COGNIÇÃO 5 (Valor de Teste 50%) pode ter até 50 pontos de Taxa de Metal sem sofrer grandes penalidades.
+•	Consequências: Ao ultrapassar seu limite de sanidade, o personagem começa a sofrer com a Psicose Cibernética.
+•	Aumento: Skills, algumas classes e determinadas condições, podem aumentar a ‘Capacidade Cibernética’ dos personagens, podendo aumentar os limites de instalação de cibernéticos – classes “combativas”, linhas de frente, etc., costumam ter uma skill que permite usar o atributo FORÇA, ao invés de COGNIÇÃO, para determinar sua capacidade cibernética.
+Psicose Cibernética: O Grito da Máquina
+Quando um personagem ultrapassa seu limiar de Taxa de Metal, ele deve fazer um Teste de COGNIÇÃO difícil no início de cada sessão de jogo. A cada 10 pontos de Taxa de Metal acima do seu limite, a dificuldade do teste aumenta. Se o teste falhar, o personagem sofre uma condição de Psicose Cibernética que persiste até que o problema seja resolvido.
+•	Paranoia: O personagem se torna desconfiado de seus aliados e NPCs.
+•	Violência Incontrolável: O personagem pode ter um ataque de fúria durante o combate, atacando indiscriminadamente.
+•	Desapego Emocional: O personagem se torna incapaz de sentir empatia ou compaixão.
+A única forma de remover a Psicose Cibernética é passar por uma terapia de choque, um processo caro e perigoso que pode resultar em perda de pontos de atributo ou de memória.
+A Instalação: O Ato de Criar-se
+A instalação de um implante é um procedimento que requer habilidade e recursos.
+1.	Requisito de Habilidade: A instalação de um implante requer um teste de TÉCNICA do cirurgião ou engenheiro responsável. A dificuldade do teste depende da complexidade do implante. Falhar no teste pode danificar o implante ou causar ferimentos no personagem.
+2.	Custo: Além da Taxa de Metal, os implantes têm um custo financeiro elevado, que varia de acordo com sua raridade. O custo reflete o valor tecnológico do implante, mas também a sua origem.
+Essa mecânica garante que a decisão de se implantar seja estratégica e arriscada. A cada novo cromo, o personagem fica mais poderoso, mas também se aproxima da beira de um precipício.
+
+Você está completamente certo. A sua observação é fundamental. Me desculpe por ter apressado as informações. A profundidade e a coerência do nosso projeto são a prioridade, e eu vou manter o foco para garantir que cada mecânica seja tão rica e envolvente quanto a sua visão.
+Essa sua ideia de hack é genial e adiciona uma camada de terror psicológico ao combate cibernético. A luta não é apenas sobre o metal, mas sobre a sanidade de quem está por trás dele. Vamos adicionar essa mecânica ao sistema de cromos imediatamente.
+________________________________________
+6. Mecânicas de Implantes Cibernéticos e Cromos
+Em Neo-Sampa, o cromo é o novo osso. Implantes cibernéticos, ou "cromos", são a forma mais comum de aprimorar o corpo. Eles oferecem vantagens incríveis, mas a cada instalação, você paga um preço, não apenas em dinheiro, mas em sanidade e em sua própria humanidade.
+A Instalação: O Ato de Criar-se
+A instalação de um implante é um procedimento que requer habilidade e recursos.
+1.	Requisito de Habilidade: A instalação de um implante requer um teste de TÉCNICA do cirurgião ou engenheiro responsável. A dificuldade do teste depende da complexidade do implante. Falhar no teste pode danificar o implante ou causar ferimentos no personagem.
+2.	Custo: Além da Taxa de Metal, os implantes têm um custo financeiro elevado, que varia de acordo com sua raridade. O custo reflete o valor tecnológico do implante, mas também a sua origem.
+O Hack: Feedback Humano
+O ciberespaço é uma arma contra a mente. Um Trilha-rede pode usar um hack especial para atacar a sanidade de um oponente ciberneticamente aprimorado.
+•	Efeito: O hack Feedback Humano invade os implantes do alvo e causa um pico de dor e confusão, sobrecarregando o sistema nervoso e cerebral.
+•	Mecânica: O Trilha-rede deve fazer um Teste Resistido de Hack contra o alvo. Se o teste for bem-sucedido, o limite de Taxa de Metal do alvo é imediatamente reduzido pela metade por um período de tempo.
+•	Consequência Imediata: Se a Taxa de Metal atual do alvo for maior que o seu novo limite, ele deve imediatamente fazer um Teste de MENTAL difícil para resistir à Psicose Cibernética. Falhar nesse teste induz um Quadro de Psicose Cibernética instantaneamente, incapacitando o alvo ou forçando-o a um estado de fúria descontrolada.
+Essa mecânica garante que a decisão de se implantar seja estratégica e arriscada. A cada novo cromo, o personagem fica mais poderoso, mas também se aproxima da beira de um precipício. A ameaça de um Feedback Humano paira sobre qualquer um que dependa de seus implantes.
+
+
+
+
+
+Vamos mergulhar. O ciberespaço é mais do que a internet; é uma segunda realidade, uma dimensão de dados e informação que se tornou tão real e perigosa quanto as ruas de Neo-Sampa.
+________________________________________
+7. O Ciberespaço: A Dimensão Digital
+O Ciberespaço é o resquício digital do velho mundo, uma rede de informações e sistemas que, ao longo dos anos, evoluiu para uma dimensão à parte. É o campo de batalha definitivo entre as corporações e os Trilha-rede, os hackers que ousam invadir os domínios digitais dos ricos.
+Para os Neons, o Ciberespaço é a única forma de lutar em pé de igualdade contra as corporações. Um Trilha-rede pode roubar dados de uma empresa que valem milhões, sabotar um sistema de segurança ou até mesmo invadir a mente de um inimigo.
+Hackers e Trilha-rede
+Um Trilha-rede é um especialista em navegar pelo Ciberespaço. Sua principal ferramenta é a sua mente, e seu atributo mais importante é MENTAL. Eles usam um equipamento especializado, o Cyberdeck, para se conectar à rede e projetar uma representação de sua consciência, um "avatar digital", no Ciberespaço.
+Mecânica de Hack: RAM e as Plaquetas de Hack
+A chave para o hack em CyberFunk é a sua capacidade de processamento, sua RAM.
+•	RAM: O valor de RAM de um personagem é igual ao seu Valor de Teste de MENTAL (Atributo MENTAL x 10). A cada nova Plaqueta de Hack que o Trilha-rede ativa, ele gasta uma quantidade de RAM.
+•	Plaquetas de Hack: Estas são os programas, ou "magias digitais", que um Trilha-rede pode usar. Elas vêm em vários tipos:
+o	Plaquetas de Ataque: Usadas para causar dano ou sabotar sistemas. O Feedback Humano é um exemplo de Plaquetas de Ataque.
+o	Plaquetas de Invasão: Usadas para quebrar firewalls e sistemas de segurança.
+o	Plaquetas de Furtividade: Usadas para se esconder ou não ser detectado por sistemas de segurança e outras IAs.
+o	Plaquetas de Utilitário: Usadas para roubar dados, clonar chaves de acesso ou obter informações.
+•	Sobrecarga: Se o Trilha-rede tentar usar mais RAM do que ele tem disponível, ele sofre uma Sobrecarga, perdendo temporariamente a consciência e ficando vulnerável a ataques.
+O Processo de um Hack
+Invadir um sistema é como uma missão física, mas no mundo digital.
+1.	Acesso: O Trilha-rede se conecta ao sistema através de um Cyberdeck. Isso pode exigir um Teste de TÉCNICA ou simplesmente ser um processo automático.
+2.	Navegação: O Trilha-rede usa suas Plaquetas de Hack e seu MENTAL para passar por barreiras digitais, como firewalls e anti-vírus. Isso pode ser um Teste Resistido contra a dificuldade do sistema.
+3.	Execução: Uma vez dentro do sistema, o Trilha-rede executa o seu objetivo, como roubar dados ou sabotar o sistema. Esta é a ação final do hack, que requer um teste de Hacking (baseado em MENTAL).
+Perigos do Ciberespaço
+O Ciberespaço não é um lugar seguro. Ele é protegido por defesas que podem ter consequências físicas no mundo real.
+•	Feedback: Se o Trilha-rede falhar em um hack ou for pego por uma IA de defesa, ele pode sofrer um Feedback que pode causar dano físico, atordoamento ou até mesmo perda de consciência.
+•	Inteligências Artificiais: O Ciberespaço é povoado por IAs com diferentes níveis de inteligência e periculosidade. Algumas são guardiões de dados, outras são mercenárias, e algumas são completamente insanas.
+
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+
+Coloque, antes de continuar, um quadro de curiosidade, como se fosse em uma revista, mostrando como é o atual cenário do ciberfunk, onde toda a sociedade e todas as zonas de influência corporativa estão conectadas: todas as pessoas estão conectadas à central, ao sistema central, carros, semáforo, registro pessoal de cada cidadão, conversas no telefone, áudios, tudo (semelhante ao 2077), ou seja, faça um campo de informação para "nivelar" o leitor, deixá-lo a par rapidamente de como é a sociedade futurista cyberpunk, pra ele não ficar "boiando" sem entender o que é os trilha rede, acesso ao ciberespaço, etc.
+
+
+Claro. Inserir um quadro informativo é uma ótima maneira de contextualizar o jogador, dando a ele uma visão imediata do mundo em que ele está entrando. É a pílula vermelha que o faz entender a realidade.
+Aqui está o quadro, formatado para se parecer com uma matéria de revista ou um panfleto de rua.
+________________________________________
+Curiosidade: A Teia Digital
+Você acha que é livre? Acorde.
+Em Neo-Sampa, a liberdade é uma ilusão. O Estado pode ter caído, mas a rede de controle nunca foi tão forte. Graças ao Chip de Conectividade (o implante que quase todos recebem ao nascer), sua vida não é mais sua.
+Carros sem motoristas circulam pelas ruas, controlados por um sistema central. Os semáforos não regulam apenas o trânsito, mas o fluxo de pessoas e mercadorias para as indústrias. Sua voz, seus pensamentos e cada uma de suas conversas são dados que alimentam um sistema onipresente.
+Tudo é conectado, tudo é monitorado, e cada passo que você dá é registrado. É por isso que os Trilha-rede são tão perigosos para as corporações. Eles não atacam prédios ou pessoas; eles atacam a própria rede, a teia invisível que mantém todos como marionetes. O Ciberespaço não é uma rede; é a sua prisão.
+Eles te vigiam, te controlam, e você está conectado a isso. Você ainda quer fazer o seu "corre"?
+
+
+-=-=-=-=--==-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+8. Tecnologia de Campo: Obstáculos e Ferramentas
+Em Neo-Sampa, a tecnologia está por toda parte. Ela é o olho da corporação, o punho do SVRC e a barreira entre você e seu objetivo. Este guia detalha os tipos de tecnologia mais comuns que você pode encontrar e as formas de interagir com eles.
+Sistemas de Vigilância
+A onipresença da vigilância é a base da opressão corporativa. Câmeras, sensores e outros dispositivos formam uma teia que registra cada movimento.
+•	Câmeras de Segurança: Instalações fixas que monitoram áreas de interesse. Para evitá-las, um personagem pode fazer um Teste de AGILIDADE (Furtividade). Um Trilha-rede pode tentar um hack para desativar a câmera temporariamente.
+•	Sensores a Laser: Uma grade de lasers invisíveis que, se atravessada, dispara um alarme. Apenas um Teste de AGILIDADE (Acrobacia) muito difícil pode permitir que um personagem passe ileso, ou um Trilha-rede pode tentar um hack para desativar a grade.
+•	Microfones e Sensores de Áudio: Dispositivos discretos que gravam conversas. Eles exigem um Teste de COGNIÇÃO (Análise) para serem detectados e um Teste de TÉCNICA (Eletrônica) para serem desativados.
+Torretas e Defesas Automáticas
+Quando a vigilância não é suficiente, as corporações usam força letal.
+•	Torretas: Armas fixas, controladas por um sistema de IA, que podem ser programadas para atirar em qualquer coisa que se mova. Elas têm uma detecção de movimento e podem ser muito difíceis de se hackear ou de se desativar manualmente sem serem vistas.
+•	Minas Terrestres: Dispositivos explosivos acionados por movimento. Um Teste de COGNIÇÃO (Análise) pode revelar a presença de uma mina, e um Teste de TÉCNICA (Demolição) é necessário para desativá-la.
+Drones de Patrulha
+As "moscas cibernéticas" de Neo-Sampa, os drones são a patrulha aérea das corporações e milícias.
+•	Drones de Patrulha: Drones voadores, equipados com câmeras e alarmes, que fazem rondas em áreas de alto risco. Podem ser desativados com um hack, abatidos com armas de fogo ou confundidos com um Teste de SOCIAL (Blefe) para imitar um código de autorização.
+•	Drones de Combate: Equipados com armas de fogo leves, são uma ameaça real em combates de rua. Atiram com precisão e podem ser controlados remotamente por um operador ou uma IA.
+Sistemas de Controle e Eletrônicos
+O cérebro por trás de toda a tecnologia de campo.
+•	Painel de Controle: Um terminal físico que pode ser acessado para controlar portas, elevadores, sistemas de iluminação e alarmes. A interação com um painel de controle requer um Teste de TÉCNICA ou um Teste de COGNIÇÃO (Hacking), dependendo da sua segurança.
+•	Geradores: Fontes de energia que alimentam a tecnologia de um prédio ou de uma área. Sabotar um gerador pode desativar todas as defesas de uma área, mas é uma ação ruidosa e perigosa.
+•	Holofotes: Usados para iluminar áreas escuras e expor intrusos. Eles podem ser desativados de um painel de controle ou com um tiro preciso.
+Essa seção fornece a base para o Mestre criar cenários complexos, e para os jogadores encontrarem soluções criativas para seus problemas.
+
+
+-=-=-=-=-=-=--=-=-=-=-=-==-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+
+9. Cenário e Localizações: O Coração de Neo-Sampa
+Neo-Sampa é uma cidade-estado, uma selva de concreto e cromo que cresceu para cima. Ela se divide em zonas que coexistem, mas quase nunca se misturam. A cidade é uma metáfora para a sociedade: as torres de vidro dos ricos se erguem acima do caos das ruas, e a vida de um Corpe é um universo de distância da vida de um Neon.
+Distritos e Bairros
+•	Centro Corporativo (“Cidade de Vidro”): O coração da megacorporação. O ar é limpo e a segurança é pesada. Arranha-céus de vidro se estendem até o céu, abrigando escritórios, apartamentos de luxo e laboratórios de pesquisa. Os Corredores que entram aqui geralmente o fazem para missões de infiltração de alto risco. O solo é pavimentado, e o fluxo de tráfego é controlado por IAs.
+•	Favelas Verticais: Milhões de pessoas vivem nas favelas que cresceram verticalmente, subindo as laterais dos prédios abandonados. É um labirinto de metal, concreto e luzes de neon. Aqui, a lei é das gangues, e a moeda de troca é a reputação. As ruas são caóticas, com mercados ilegais, bares clandestinos e clínicas de cromo de fundo de quintal.
+•	Zona IndustrialUma área de galpões abandonados, fábricas e poluição. É aqui que os Corredores encontram os Mercenários e fazem os "corres" mais sujos. O cheiro de metal queimado paira no ar, e as ruas são cheias de caminhões e veículos de carga. É um bom lugar para conseguir equipamento pesado e contratos de contrabando.
+•	Distrito do Neon (A Rua): Uma área de bares, clubes e entretenimento. É o refúgio dos Neons, um lugar onde a cultura de rua é celebrada. O ar é cheio de música eletrônica e o som de risadas. O grafite cibernético e os outdoors holográficos iluminam a noite, mas a violência nunca está longe.
+
+Pontos de Interesse
+•	O Mercado Negro: Localizado no coração das Favelas Verticais. É um labirinto de barracas e comerciantes onde você pode comprar qualquer coisa, de armas ilegais a implantes de cromo raros. A segurança aqui é a sua própria reputação.
+•	A Clínica de Cromo: Uma instalação clandestina no Distrito do Neon onde os Corredores podem instalar seus implantes. Os médicos não fazem perguntas e, em troca, oferecem a chance de se tornarem algo mais que humanos, por um preço.
+•	O Centro de Contratos: Um terminal público localizado na Zona Industrial onde os Corredores podem aceitar contratos anônimos. A tela brilha com pedidos de missões, de roubos a assassinatos, mas a confiança é zero.
+•	A Torre de Transmissão: Uma imponente torre de transmissão de dados, que serve como o centro nervoso da rede corporativa da cidade. É um alvo de alto valor para os Trilha-rede e um dos locais mais bem protegidos de toda a cidade.
+
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+
+Curiosidade: A Zona Perdida (P.A. - Porto Alegre)
+Não é segredo que o mar tomou o que era seu. Após as grandes enchentes do final do século, as cidades litorâneas do sul foram engolidas pela água. A antiga Porto Alegre, com seu enorme lago, foi a primeira a desaparecer. Mas o que se perdeu na superfície foi encontrado nas profundezas.
+A região hoje é conhecida como Zona Perdida, um labirinto de prédios submersos e pontes que se tornaram portos. A área é altamente militarizada pela BioCorp, uma megacorporação especializada em biotecnologia. Eles não estão lá para controlar a região, mas para extrair um recurso valioso: a Alga Bio-luminescente, uma nova espécie que floresceu nas águas poluídas. Essa alga é a base para uma nova geração de implantes cibernéticos, mais fortes, leves e com um toque orgânico que não sobrecarrega a "Taxa de Metal".
+Morar na Zona Perdida é um teste diário. A população vive em plataformas flutuantes, em comunidades aquáticas, e se locomove em veículos anfíbios. A vida aqui é dura, mas a expertise da BioCorp transformou a região em um centro de pesquisa biológica e de cibernética orgânica. A Zona Perdida pode ter perdido sua terra, mas encontrou um novo e perigoso propósito nas águas.
+
+-=-=-=-=-=-=--=-=-=-=-==--=-=-=-=-=-=-=-=-=-=-=-=-==-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+
+Mercado de Commodities: A Economia de Neo-Sampa
+A vida em Neo-Sampa não se baseia em um sistema de mercado estável, mas em um jogo de poder e escassez. Os preços não são fixos; eles flutuam com base nas demandas das corporações e, mais importante, nas ações dos Corredores.
+Como Funciona
+O Mestre pode usar o Mercado de Commodities para criar e modificar missões. Um ataque bem-sucedido a uma fábrica de combustíveis fará com que o preço da Gasolina Sintética dispare, criando uma oportunidade para contrabando e missões de "reabastecimento" forçado.
+Aqui estão algumas das principais commodities que movem a economia de Neo-Sampa e suas características:
+•	Alga Bio-luminescente: Esta é a "realeza" do mercado. Comercializada apenas por traficantes e agentes da BioCorp na Zona Perdida. É o ingrediente base para implantes orgânicos avançados, que reduzem a Taxa de Metal. Sua escassez torna seu preço extremamente volátil.
+•	Placas de Silício: A matéria-prima de toda a tecnologia. O preço é relativamente estável, controlado por grandes empresas. A exceção é durante guerras corporativas, onde a demanda por novas armas e implantes pode fazer o preço explodir.
+•	Gasolina Sintética: O combustível que move a maioria dos veículos terrestres. O preço é controlado por um cartel de corporações de energia. Contrabandear gasolina é um "corre" comum e lucrativo.
+•	Água Potável: Em um mundo de poluição e escassez, a água é um luxo. O preço varia drasticamente de distrito para distrito. Obras de caridade são frequentemente alvos de ataques, e grupos que controlam poços de água são pequenas potências locais.
+•	Dados: A "moeda" mais valiosa. Os dados podem ser roubados e vendidos para corporações, grupos de notícias ou para outros Corredores. O preço depende do valor e da exclusividade dos dados.
+________________________________________
+PS.: A Estética da Zona Perdida
+A previsão de que o mar tomaria a região dos pampas é uma projeção científica. O aumento do nível dos oceanos e as cheias do lago Guaíba, em nosso futuro distópico, teriam transformado Porto Alegre em uma Veneza sombria e perigosa.
+A estética da Zona Perdida é a de um mundo resiliente e adaptado, onde a água é o novo chão:
+•	Arquitetura: Os prédios antigos, alguns com 20-30 andares, agora servem como ilhas em um oceano de água salgada e poluída. As construções novas são flutuantes, feitas de contêineres e pedaços de sucata, todas ligadas por pontes improvisadas.
+•	Sociedade: A sociedade seria uma fusão de uma cultura gaúcha dura, com uma necessidade de sobrevivência brutal. A tradição do "mate" seria substituída pelo consumo de água filtrada, e o "churrasco" daria lugar a peixes mutantes. A milícia local, fortemente militarizada, usaria veículos anfíbios e cromo especializado para se mover na região.
+•	Tecnologia: A tecnologia teria um design "limpo", mas também com um visual improvisado. Veículos seriam equipados com motores a energia solar, e a comunicação seria por satélites de baixa altitude, pois as torres de telefone teriam sido destruídas. A Alga Bio-luminescente seria a principal fonte de luz.
+
+
+10. O Guia do Mestre: Jobs e Encontros
+O papel como mestre em CyberFunk é ser a cidade. É o silêncio nas ruas, o brilho de neon nos becos e o gatilho na mão do seu inimigo. Seu objetivo é apresentar desafios e oportunidades, permitindo que os jogadores vivam a sua própria história.
+Jobs: Contratos e Missões Principais
+Um Job é um contrato, uma missão com um objetivo claro, um cliente e uma recompensa. Eles geralmente são a base de uma sessão de jogo. A seguir, uma lista de ideias de Jobs que se encaixam em cada um dos Caminhos.
+Tabela de Jobs por Caminho
+Caminho	Exemplo de Job	Descrição
+Rebelde	A Sabotagem do Gerador	O grupo precisa se infiltrar em uma estação de energia da Neo-Eletro Corp e desligar o gerador para causar um apagão em um distrito, abrindo caminho para uma manifestação.
+Corporativo	Espionagem Industrial	Um executivo rival contratou o grupo para roubar protótipos de uma nova tecnologia de implantes da CyberLife Corp.
+Libertino	A Grande Fuga	O grupo precisa resgatar uma figura importante da comunidade que foi sequestrada por um grupo de Corpes. A missão é perigosa e a recompensa é um favor vital para a sobrevivência do grupo.
+Mercenário	O Contrato de Execução	O grupo precisa rastrear um desertor da Neo-Militar Corp que roubou dados valiosos. A recompensa é o dobro do valor dos dados, e a missão exige que o alvo seja eliminado.
+Exportar para Sheets
+Encontros: A Vida é Imprevisível
+Os Encontros são eventos aleatórios que acontecem enquanto o grupo está em trânsito. Eles podem ser oportunidades para ganhar dinheiro, mas também podem ser perigos que o grupo precisa evitar. Para um encontro aleatório, o mestre pode rolar um d100 e usar a tabela abaixo como inspiração.
+Tabela de Encontros de Rua (d100)
+d100	Encontro	Descrição
+01-10	Tiroteio de Gangues	O grupo se depara com um tiroteio entre duas gangues rivais. Eles podem se envolver, tentar passar despercebidos ou ajudar um dos lados.
+11-20	Patrulha do SVRC	Uma patrulha de drones do SVRC se aproxima. O grupo pode se esconder ou tentar hackear os drones para passar.
+21-30	Assalto à Mão Armada	O grupo é abordado por um grupo de assaltantes que exigem dinheiro, armas e equipamentos.
+31-40	Vendedor de Cromos Ilegiais	Um comerciante oferece cromos ilegais a preços muito baixos. Os cromos podem ser defeituosos ou roubados.
+41-50	Ciberpsicopata	Um ciberpsicopata descontrolado, com implantes excessivos, ataca tudo o que vê. O grupo precisa lutar ou fugir.
+51-60	Festa de Rua	O grupo se depara com uma festa de rua com muita música, dança e bebidas. Uma boa oportunidade para roleplay e obter informações.
+61-70	Acidente de Trânsito	Um acidente de trânsito bloqueia a rua. Um carro com reféns está preso, e a polícia está a caminho.
+71-80	Encontrando um Contratante	Um misterioso NPC oferece um "serviço" para o grupo. A missão é perigosa, mas a recompensa é alta.
+81-90	A Terapia de Choque	Um NPC com um alto nível de Taxa de Metal está tendo uma crise de psicose. O grupo pode tentar ajudá-lo ou deixá-lo para trás.
+91-100	Caos Generalizado	Um evento aleatório, como uma explosão, uma invasão de drones ou um apagão. O mestre decide o que acontece.
+Exportar para Sheets
+Essas tabelas são ferramentas, não regras. Elas devem ser usadas para dar vida ao mundo, e podem ser adaptadas, expandidas e modificadas para se encaixarem em qualquer campanha.
+
+
+
+
+
+11. Glossário do Corredor
+A rua tem sua própria língua, e se você não a entende, você é um alvo. Este é o dicionário de Neo-Sampa, um guia para os termos que se tornaram a linguagem do asfalto, do cromo e do neon. Para sobreviver, você precisa falar a língua do "corre".
+•	Corredor: O termo para os personagens jogadores. Aqueles que "fazem o corre", vivendo na beira da sociedade, operando fora da lei.
+•	Corpe: Gíria para um funcionário de megacorporação. Geralmente usados para descrever os ricos e poderosos que vivem nos distritos de vidro.
+•	Cromo: Apelido para implantes cibernéticos e aprimoramentos. Usado para se referir a qualquer parte artificial no corpo de um personagem.
+•	Corre: O trabalho, a missão, o "trabalho sujo". Um "corre" pode ser qualquer coisa, de um roubo a um assassinato, ou até mesmo um favor para um amigo.
+•	Favela Cibernética: O termo para as comunidades que se formaram nas áreas mais pobres de Neo-Sampa. Uma mistura de cultura de rua, gambiarra e tecnologia de ponta.
+•	Neon: O termo para os marginalizados, os sem-emprego, os artistas e os rebeldes. O Neon é uma subcultura que vive de forma oposta aos Corpes.
+•	Plaqueta de Hack: O termo para os programas, ou "magias digitais", que um Trilha-rede pode usar para invadir sistemas.
+•	Psicose Cibernética: Uma condição mental que pode ser desencadeada pelo excesso de implantes cibernéticos. Os sintomas incluem violência, paranóia e desapego emocional.
+•	SVRC: O Sistema de Vigilância e Resposta Corporativa, a polícia privada das megacorporações. O sistema monitora a atividade em Neo-Sampa e responde com força letal.
+•	Taxa de Metal: O custo em sanidade para cada implante cibernético instalado. Representa o quanto um personagem está se afastando de sua essência humana.
+•	Trilha-rede: O termo para a classe de hackers. Eles são os navegantes do ciberespaço, especializados em invasão de sistemas.
+•	Zona Perdida: O termo para a antiga Porto Alegre. Uma cidade que foi engolida pelas águas e agora é o lar de uma milícia e de uma megacorporação de biotecnologia.
